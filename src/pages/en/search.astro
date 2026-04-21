@@ -1,0 +1,37 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { t, type Lang } from '@/i18n/ui';
+const lang: Lang = 'en';
+---
+<BaseLayout title={t('search.title', lang)}>
+  <header class="mb-8">
+    <h1 class="font-display text-4xl md:text-5xl text-starlight mb-2">
+      {t('search.title', lang)}
+    </h1>
+    <p class="text-muted">{t('search.empty', lang)}</p>
+  </header>
+
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+  <div id="search" class="pagefind-themed"></div>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', async () => {
+      const { PagefindUI } = await import('/pagefind/pagefind-ui.js');
+      new PagefindUI({
+        element: '#search',
+        showSubResults: true,
+        resetStyles: false,
+      });
+    });
+  </script>
+  <style is:global>
+    .pagefind-ui {
+      --pagefind-ui-primary: #7B5BFF;
+      --pagefind-ui-text: #E8E2FF;
+      --pagefind-ui-background: #161132;
+      --pagefind-ui-border: #2A1F5C;
+      --pagefind-ui-tag: #1E1840;
+      --pagefind-ui-border-radius: 0.75rem;
+      --pagefind-ui-font: 'Inter', system-ui, sans-serif;
+    }
+  </style>
+</BaseLayout>

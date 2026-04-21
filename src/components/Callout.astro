@@ -1,0 +1,35 @@
+---
+interface Props {
+  type?: 'info' | 'warning' | 'tip' | 'lore';
+  title?: string;
+}
+const { type = 'info', title } = Astro.props;
+
+const styles = {
+  info: 'border-arcane-500/50 bg-arcane-500/10 text-arcane-300',
+  warning: 'border-gold-500/50 bg-gold-500/10 text-gold-400',
+  tip: 'border-emerald-500/50 bg-emerald-500/10 text-emerald-300',
+  lore: 'border-void-400/60 bg-void-500/15 text-starlight',
+};
+
+const icons = {
+  info: '✦',
+  warning: '⚠',
+  tip: '✓',
+  lore: '📜',
+};
+---
+<aside class:list={[
+  'my-6 rounded-lg border-l-4 px-5 py-4 backdrop-blur-sm',
+  styles[type],
+]}>
+  {title && (
+    <p class="font-display text-lg mb-1 flex items-center gap-2">
+      <span aria-hidden="true">{icons[type]}</span>
+      <span>{title}</span>
+    </p>
+  )}
+  <div class="text-starlight/90 leading-relaxed">
+    <slot />
+  </div>
+</aside>

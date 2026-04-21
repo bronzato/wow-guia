@@ -1,0 +1,23 @@
+---
+// Static redirect: /?lang=xx or default -> /pt/
+// On S3+CloudFront, this HTML is served at / and performs client-side redirect.
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content="0; url=/pt/" />
+    <link rel="canonical" href="/pt/" />
+    <title>Guia Midnight</title>
+    <script is:inline>
+      (function () {
+        var lang = (navigator.language || 'pt').toLowerCase();
+        var target = lang.startsWith('en') ? '/en/' : '/pt/';
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecionando… <a href="/pt/">Ir para o guia</a></p>
+  </body>
+</html>

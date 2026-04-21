@@ -1,0 +1,59 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import GuideCard from '@/components/GuideCard.astro';
+import FadeIn from '@/components/motion/FadeIn.tsx';
+import { getCollection } from 'astro:content';
+import { t, guidesBase, searchPath, type Lang } from '@/i18n/ui';
+
+const lang: Lang = 'pt';
+const all = await getCollection('guides', ({ id, data }) => id.startsWith('pt/') && !data.draft);
+const featured = all.sort((a, b) => a.data.order - b.data.order).slice(0, 6);
+---
+<BaseLayout>
+  <section class="relative py-12 md:py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-arcane-radial opacity-70 pointer-events-none" aria-hidden="true"></div>
+    <div class="absolute inset-0 bg-starfield pointer-events-none opacity-40" aria-hidden="true"></div>
+
+    <FadeIn client:load>
+      <div class="relative text-center max-w-3xl mx-auto">
+        <p class="font-display text-sm uppercase tracking-[0.3em] text-arcane-300 mb-4">
+          World of Warcraft · Midnight · Season 1
+        </p>
+        <h1 class="font-display text-5xl md:text-7xl text-starlight leading-tight mb-5">
+          {t('hero.title', lang)}
+        </h1>
+        <p class="text-lg md:text-xl text-starlight/80 leading-relaxed mb-8">
+          {t('hero.subtitle', lang)}
+        </p>
+        <div class="flex flex-wrap gap-3 justify-center">
+          <a href={`${guidesBase[lang]}/`} class="btn-arcane">{t('hero.cta.explore', lang)} →</a>
+          <a href={`${searchPath[lang]}/`} class="btn-ghost">{t('hero.cta.search', lang)}</a>
+        </div>
+      </div>
+    </FadeIn>
+  </section>
+
+  <section class="mt-16">
+    <FadeIn client:visible>
+      <h2 class="font-display text-3xl text-starlight mb-6 flex items-baseline gap-3">
+        <span class="w-2 h-2 rounded-full bg-arcane-500 shadow-glow-arcane"></span>
+        {t('home.featured', lang)}
+      </h2>
+    </FadeIn>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {featured.map((g, i) => (
+        <FadeIn client:visible delay={i * 0.05}>
+          <GuideCard
+            href={`${guidesBase[lang]}/${g.slug.replace(/^pt\//, '')}/`}
+            title={g.data.title}
+            description={g.data.description}
+            icon={g.data.icon}
+            category={g.data.category}
+            difficulty={g.data.difficulty}
+            lang={lang}
+          />
+        </FadeIn>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm --version)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(pnpm --version)",
+      "PowerShell(Get-Command node,npm,pnpm -ErrorAction SilentlyContinue | Select-Object Name,Source; if \\(Test-Path \"$env:ProgramFiles\\\\nodejs\\\\node.exe\"\\) { \"Found nodejs in Program Files\" }; if \\(Test-Path \"$env:APPDATA\\\\npm\"\\) { \"Found npm appdata\" }; if \\(Test-Path \"$env:LOCALAPPDATA\\\\pnpm\"\\) { \"Found pnpm localappdata\" }; if \\(Test-Path \"$env:LOCALAPPDATA\\\\fnm_multishells\"\\) { \"Found fnm\" }; if \\(Test-Path \"$env:USERPROFILE\\\\.volta\"\\) { \"Found volta\" }; if \\(Test-Path \"$env:USERPROFILE\\\\scoop\\\\apps\\\\nodejs\"\\) { \"Found scoop nodejs\" })",
+      "PowerShell(choco --version)",
+      "PowerShell(winget --version)",
+      "PowerShell(winget search OpenJS.NodeJS --source winget)",
+      "PowerShell(winget search OpenJS.NodeJS --accept-source-agreements --disable-interactivity)",
+      "PowerShell($ProgressPreference='SilentlyContinue')",
+      "PowerShell(winget install --id OpenJS.NodeJS.LTS --exact --scope user --accept-package-agreements --accept-source-agreements --disable-interactivity --silent)",
+      "PowerShell($env:PATH = \"C:\\\\Users\\\\glaub\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64;$env:PATH\"; node --version; npm --version; npm install -g pnpm@9 --silent 2>&1 | Select-Object -Last 5; pnpm --version)",
+      "PowerShell($env:PATH = \"C:\\\\Users\\\\glaub\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64;$env:APPDATA\\\\npm;$env:PATH\"; pnpm install)",
+      "PowerShell($env:PATH = \"C:\\\\Users\\\\glaub\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64;$env:APPDATA\\\\npm;$env:PATH\"; pnpm build)",
+      "PowerShell($env:PATH = \"C:\\\\Users\\\\glaub\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64;$env:APPDATA\\\\npm;$env:PATH\"; pnpm preview --host 127.0.0.1 --port 4321)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} -> %{redirect_url}\\\\n\" http://127.0.0.1:4321/)",
+      "Bash(curl -s -o /dev/null -w \"/pt/ HTTP %{http_code}\\\\n\" http://127.0.0.1:4321/pt/)",
+      "Bash(curl -s -o /dev/null -w \"/pt/guias/moedas/ HTTP %{http_code}\\\\n\" http://127.0.0.1:4321/pt/guias/moedas/)",
+      "PowerShell($env:PATH = \"C:\\\\Users\\\\glaub\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\node-v24.15.0-win-x64;$env:APPDATA\\\\npm;$env:PATH\"; pnpm add reading-time mdast-util-to-string)"
+    ]
+  }
+}

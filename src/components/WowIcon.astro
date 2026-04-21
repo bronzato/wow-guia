@@ -1,0 +1,22 @@
+---
+interface Props {
+  icon: string;
+  size?: number;
+  alt?: string;
+  class?: string;
+}
+const { icon, size = 40, alt = '', class: className = '' } = Astro.props;
+const src = `https://wow.zamimg.com/images/wow/icons/large/${icon}.jpg`;
+---
+<img
+  src={src}
+  width={size}
+  height={size}
+  alt={alt}
+  loading="lazy"
+  decoding="async"
+  class:list={[
+    'inline-block rounded-md border border-midnight-border bg-midnight-elevated',
+    className,
+  ]}
+/>

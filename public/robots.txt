@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guia-midnight.example.com/sitemap.xml

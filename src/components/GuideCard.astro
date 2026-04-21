@@ -1,0 +1,32 @@
+---
+import WowIcon from './WowIcon.astro';
+import HoverCard from './motion/HoverCard.tsx';
+import { t, type Lang } from '@/i18n/ui';
+
+interface Props {
+  href: string;
+  title: string;
+  description: string;
+  icon: string;
+  category: string;
+  difficulty: string;
+  lang: Lang;
+}
+const { href, title, description, icon, category, difficulty, lang } = Astro.props;
+---
+<HoverCard client:visible href={href} className="arcane-card block p-5 h-full no-underline">
+  <div class="flex items-start gap-4 relative">
+    <WowIcon icon={icon} size={48} alt="" class="shadow-glow-arcane flex-shrink-0" />
+    <div class="flex-1 min-w-0">
+      <div class="flex items-center gap-2 mb-1.5 text-xs">
+        <span class="uppercase tracking-wider text-arcane-300 font-display">
+          {t(`category.${category}`, lang)}
+        </span>
+        <span class="text-muted">•</span>
+        <span class="text-muted">{t(`difficulty.${difficulty}`, lang)}</span>
+      </div>
+      <h3 class="font-display text-xl text-starlight mb-1.5 leading-tight">{title}</h3>
+      <p class="text-sm text-starlight/70 leading-relaxed line-clamp-3">{description}</p>
+    </div>
+  </div>
+</HoverCard>

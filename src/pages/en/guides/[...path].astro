@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import GuideLayout from '@/layouts/GuideLayout.astro';
+
+export async function getStaticPaths() {
+  const all = await getCollection('guides', ({ id }) => id.startsWith('en/'));
+  return all.map((entry) => {
+    const path = entry.slug
+      .replace(/^en\//, '')
+      .replace(/\/index$/, '');
+    return {
+      params: { path },
+      props: { entry },
+    };
+  });
+}
+
+const { entry } = Astro.props;
+const { Content, headings, remarkPluginFrontmatter } = await entry.render();
+const readingTime: number | undefined = remarkPluginFrontmatter?.readingTime;
+---
+<GuideLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  icon={entry.data.icon}
+  category={entry.data.category}
+  difficulty={entry.data.difficulty}
+  updated={entry.data.updated}
+  headings={headings}
+  readingTime={readingTime}
+>
+  <Content />
+</GuideLayout>

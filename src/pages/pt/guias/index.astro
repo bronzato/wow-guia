@@ -1,0 +1,50 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import GuideCard from '@/components/GuideCard.astro';
+import FadeIn from '@/components/motion/FadeIn.tsx';
+import { getCollection } from 'astro:content';
+import { t, guidesBase, type Lang } from '@/i18n/ui';
+
+const lang: Lang = 'pt';
+const all = await getCollection('guides', ({ id, data }) => id.startsWith('pt/') && !data.draft);
+
+const categoriesOrder = ['economia', 'pve', 'progressao', 'profissoes', 'social'] as const;
+const byCategory = categoriesOrder.map((cat) => ({
+  key: cat,
+  items: all
+    .filter((g) => g.data.category === cat)
+    .sort((a, b) => a.data.order - b.data.order),
+})).filter((c) => c.items.length > 0);
+---
+<BaseLayout title={t('nav.guides', lang)}>
+  <header class="mb-10">
+    <h1 class="font-display text-4xl md:text-5xl text-starlight">{t('home.all_guides', lang)}</h1>
+  </header>
+
+  <div class="space-y-12">
+    {byCategory.map((group, gi) => (
+      <section>
+        <FadeIn client:visible>
+          <h2 class="font-display text-2xl text-arcane-300 mb-5 uppercase tracking-widest">
+            {t(`category.${group.key}`, lang)}
+          </h2>
+        </FadeIn>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {group.items.map((g, i) => (
+            <FadeIn client:visible delay={i * 0.04}>
+              <GuideCard
+                href={`${guidesBase[lang]}/${g.slug.replace(/^pt\//, '')}/`}
+                title={g.data.title}
+                description={g.data.description}
+                icon={g.data.icon}
+                category={g.data.category}
+                difficulty={g.data.difficulty}
+                lang={lang}
+              />
+            </FadeIn>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

@@ -1,0 +1,11 @@
+---
+import { getLangFromUrl, t } from '@/i18n/ui';
+const lang = getLangFromUrl(Astro.url);
+const year = new Date().getFullYear();
+---
+<footer class="mt-24 border-t border-midnight-border/60 bg-midnight-bg/40">
+  <div class="mx-auto max-w-6xl px-6 py-10 text-sm text-muted">
+    <p class="mb-3">{t('footer.disclaimer', lang)}</p>
+    <p class="text-xs">© {year} — {t('footer.made_with', lang)} ✦</p>
+  </div>
+</footer>

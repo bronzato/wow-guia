@@ -1,0 +1,146 @@
+@import '@fontsource/cinzel/400.css';
+@import '@fontsource/cinzel/600.css';
+@import '@fontsource/cinzel/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    @apply bg-midnight-bg text-starlight antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans min-h-screen;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% -10%, rgba(123, 91, 255, 0.18), transparent 60%),
+      radial-gradient(ellipse 60% 40% at 90% 110%, rgba(59, 45, 143, 0.25), transparent 70%),
+      linear-gradient(180deg, #0B0820 0%, #07051A 100%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-wide;
+  }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+
+  ::selection {
+    @apply bg-arcane-500/40 text-starlight;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-midnight-bg;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-midnight-border rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-arcane-700;
+  }
+}
+
+@layer components {
+  .arcane-card {
+    @apply relative bg-midnight-surface/80 border border-midnight-border rounded-xl backdrop-blur-sm overflow-hidden;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+  }
+
+  .arcane-card:hover {
+    @apply border-arcane-500/60 shadow-glow-arcane;
+    transform: translateY(-2px);
+  }
+
+  .arcane-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(123, 91, 255, 0.08), transparent 50%);
+    pointer-events: none;
+  }
+
+  .btn-arcane {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-lg font-medium;
+    @apply bg-arcane-600 text-starlight border border-arcane-400/30;
+    @apply hover:bg-arcane-500 hover:shadow-glow-arcane;
+    transition: all 0.25s ease;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-lg font-medium;
+    @apply bg-transparent text-starlight border border-midnight-border;
+    @apply hover:border-arcane-500 hover:bg-arcane-500/10;
+    transition: all 0.25s ease;
+  }
+
+  .prose-arcane {
+    @apply text-starlight/90 leading-relaxed;
+  }
+  .prose-arcane h2 {
+    @apply text-3xl font-display text-starlight mt-10 mb-4 pb-2 border-b border-midnight-border;
+  }
+  .prose-arcane h3 {
+    @apply text-2xl font-display text-arcane-300 mt-8 mb-3;
+  }
+  .prose-arcane p {
+    @apply my-4 text-starlight/85;
+  }
+  .prose-arcane ul {
+    @apply my-4 ml-6 list-disc space-y-1.5 text-starlight/85;
+  }
+  .prose-arcane ol {
+    @apply my-4 ml-6 list-decimal space-y-1.5 text-starlight/85;
+  }
+  .prose-arcane a {
+    @apply text-arcane-300 underline decoration-arcane-500/40 underline-offset-4 hover:decoration-arcane-400;
+  }
+  .prose-arcane code {
+    @apply bg-midnight-elevated px-1.5 py-0.5 rounded text-gold-400 text-sm font-mono;
+  }
+  .prose-arcane strong {
+    @apply text-starlight font-semibold;
+  }
+  .prose-arcane table {
+    @apply w-full my-6 border-collapse;
+  }
+  .prose-arcane th, .prose-arcane td {
+    @apply border border-midnight-border px-4 py-2 text-left;
+  }
+  .prose-arcane th {
+    @apply bg-midnight-elevated text-arcane-300 font-display;
+  }
+
+  .starfield {
+    position: absolute;
+    inset: 0;
+    background-image: var(--tw-bg-starfield);
+    pointer-events: none;
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

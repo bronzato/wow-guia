@@ -1,0 +1,148 @@
+---
+import '@/styles/global.css';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import Sidebar from '@/components/Sidebar.astro';
+import WowIcon from '@/components/WowIcon.astro';
+import FadeIn from '@/components/motion/FadeIn.tsx';
+import { getLangFromUrl, t, guidesBase } from '@/i18n/ui';
+import { navPt } from '@/data/nav-pt';
+
+interface Heading { depth: number; slug: string; text: string; }
+
+interface Props {
+  title: string;
+  description: string;
+  icon: string;
+  category: string;
+  difficulty: string;
+  updated: Date;
+  headings: Heading[];
+  readingTime?: number;
+}
+
+const { title, description, icon, category, difficulty, updated, headings, readingTime } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const SITE = 'https://guia-midnight.example.com';
+
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const canonicalURL = new URL(Astro.url.pathname, SITE).href;
+
+const dateFmt = updated.toLocaleDateString(lang === 'pt' ? 'pt-BR' : 'en-US', {
+  day: '2-digit', month: 'short', year: 'numeric',
+});
+
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  dateModified: updated.toISOString(),
+  inLanguage: lang === 'pt' ? 'pt-BR' : 'en',
+  url: canonicalURL,
+  publisher: { '@type': 'Organization', name: 'Guia Midnight', url: SITE },
+  image: `${SITE}/og-default.png`,
+});
+
+const pageTitle = `${title} — ${t('site.title', lang)}`;
+const navItems = lang === 'pt' ? navPt : navPt; // EN nav will mirror PT for now
+---
+<!doctype html>
+<html lang={lang === 'pt' ? 'pt-BR' : 'en'}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={`${SITE}/og-default.png`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${SITE}/og-default.png`} />
+    <meta name="theme-color" content="#0B0820" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="application/ld+json" set:html={jsonLd} />
+  </head>
+  <body class="bg-midnight-bg">
+    <Header showSidebarToggle={true} />
+
+    <div class="flex max-w-[1400px] mx-auto">
+      <Sidebar navItems={navItems} currentPath={Astro.url.pathname} />
+
+      <main class="flex-1 min-w-0 px-6 py-8 lg:py-10">
+        <div data-pagefind-body>
+          <nav class="mb-6 text-sm">
+            <a href={`${guidesBase[lang]}/`} class="text-muted hover:text-arcane-300 transition-colors">
+              ← {t('guide.back', lang)}
+            </a>
+          </nav>
+
+          <FadeIn client:load>
+            <header class="mb-10 flex items-start gap-4">
+              <WowIcon icon={icon} size={64} alt="" class="shadow-glow-arcane flex-shrink-0 hidden sm:block" />
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2 mb-2 text-xs"
+                     data-pagefind-filter={`category:${category}`}>
+                  <span class="uppercase tracking-widest text-arcane-300 font-display">
+                    {category}
+                  </span>
+                  <span class="text-muted">•</span>
+                  <span class="text-muted">{t(`difficulty.${difficulty}`, lang)}</span>
+                  <span class="text-muted">•</span>
+                  <time datetime={updated.toISOString()} class="text-muted">
+                    {t('guide.updated', lang)} {dateFmt}
+                  </time>
+                  {readingTime && (
+                    <>
+                      <span class="text-muted">•</span>
+                      <span class="text-muted">{readingTime} {t('guide.reading_time', lang)}</span>
+                    </>
+                  )}
+                </div>
+                <h1 class="font-display text-3xl md:text-4xl lg:text-5xl text-starlight leading-tight">
+                  {title}
+                </h1>
+                <p class="mt-3 text-base md:text-lg text-starlight/70 max-w-2xl">{description}</p>
+              </div>
+            </header>
+          </FadeIn>
+
+          <div class="grid grid-cols-1 xl:grid-cols-[1fr_200px] gap-10">
+            <article class="prose-arcane">
+              <slot />
+            </article>
+
+            {toc.length > 0 && (
+              <aside class="hidden xl:block">
+                <div class="sticky top-24">
+                  <p class="text-xs uppercase tracking-widest text-arcane-300 font-display mb-3">
+                    {t('guide.toc', lang)}
+                  </p>
+                  <ul class="space-y-2 text-xs border-l border-midnight-border pl-3">
+                    {toc.map((h) => (
+                      <li class:list={[h.depth === 3 && 'ml-3']}>
+                        <a href={`#${h.slug}`} class="text-muted hover:text-arcane-300 transition-colors leading-relaxed">
+                          {h.text}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </aside>
+            )}
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <Footer />
+  </body>
+</html>

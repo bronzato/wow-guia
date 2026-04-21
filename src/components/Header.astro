@@ -1,0 +1,56 @@
+---
+import { getLangFromUrl, t, guidesBase, searchPath } from '@/i18n/ui';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+const lang = getLangFromUrl(Astro.url);
+const home = `/${lang}/`;
+
+interface Props {
+  showSidebarToggle?: boolean;
+}
+const { showSidebarToggle = false } = Astro.props;
+---
+<header class="sticky top-0 z-40 border-b border-midnight-border/60 bg-midnight-bg/80 backdrop-blur-lg">
+  <div class="mx-auto max-w-[1400px] px-4 h-16 flex items-center justify-between gap-3">
+
+    <div class="flex items-center gap-3">
+      {showSidebarToggle && (
+        <button
+          id="sidebar-toggle"
+          class="lg:hidden p-2 rounded-md text-muted hover:text-starlight hover:bg-midnight-elevated transition-colors"
+          aria-label="Abrir menu"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/>
+          </svg>
+        </button>
+      )}
+
+      <a href={home} class="flex items-center gap-2 group">
+        <span class="relative w-8 h-8 rounded-full bg-gradient-to-br from-arcane-500 to-void-500 shadow-glow-arcane flex items-center justify-center flex-shrink-0">
+          <span class="font-display text-starlight text-sm">M</span>
+          <span class="absolute inset-0 rounded-full animate-pulse-glow pointer-events-none"></span>
+        </span>
+        <span class="font-display text-xl tracking-wider text-starlight group-hover:text-arcane-300 transition-colors hidden sm:inline">
+          {t('site.title', lang)}
+        </span>
+      </a>
+    </div>
+
+    <nav class="hidden md:flex items-center gap-1 text-sm">
+      <a href={home} class="px-3 py-2 text-muted hover:text-starlight transition-colors">{t('nav.home', lang)}</a>
+      <a href={`${guidesBase[lang]}/`} class="px-3 py-2 text-muted hover:text-starlight transition-colors">{t('nav.guides', lang)}</a>
+      <a href={`${searchPath[lang]}/`} class="px-3 py-2 text-muted hover:text-starlight transition-colors">{t('nav.search', lang)}</a>
+    </nav>
+
+    <LanguageSwitcher />
+  </div>
+</header>
+
+{showSidebarToggle && (
+  <script>
+    document.getElementById('sidebar-toggle')?.addEventListener('click', () => {
+      window.dispatchEvent(new CustomEvent('toggle-sidebar'));
+    });
+  </script>
+)}

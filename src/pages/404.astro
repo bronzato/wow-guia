@@ -1,0 +1,43 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getLangFromUrl, t, guidesBase } from '@/i18n/ui';
+const lang = getLangFromUrl(Astro.url);
+---
+<BaseLayout title="404 — Página não encontrada">
+  <section class="min-h-[70vh] flex items-center justify-center text-center py-20">
+    <div class="relative max-w-xl mx-auto">
+
+      <!-- Glow de fundo -->
+      <div
+        class="absolute inset-0 -z-10 blur-3xl opacity-30 rounded-full"
+        style="background: radial-gradient(ellipse, #7B5BFF 0%, #3B2D8F 50%, transparent 80%)"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Ícone arcano -->
+      <div class="mb-6 flex justify-center">
+        <span class="relative inline-flex items-center justify-center w-24 h-24 rounded-full bg-midnight-surface border border-midnight-border shadow-glow-arcane">
+          <span class="font-display text-5xl text-arcane-300 select-none animate-float">✦</span>
+        </span>
+      </div>
+
+      <p class="font-display text-sm uppercase tracking-[0.3em] text-arcane-400 mb-3">Erro 404</p>
+
+      <h1 class="font-display text-4xl md:text-5xl text-starlight mb-4 leading-tight">
+        Você se perdeu nas trevas da Midnight
+      </h1>
+
+      <p class="text-starlight/70 text-lg mb-8 leading-relaxed">
+        Esta página não existe — ou foi consumida pelas sombras do Vazio.
+        <br class="hidden sm:block" />
+        Tente voltar para a segurança dos guias.
+      </p>
+
+      <div class="flex flex-wrap gap-3 justify-center">
+        <a href={`/${lang}/`} class="btn-arcane">Ir para o início</a>
+        <a href={`${guidesBase[lang]}/`} class="btn-ghost">Ver todos os guias</a>
+      </div>
+
+    </div>
+  </section>
+</BaseLayout>

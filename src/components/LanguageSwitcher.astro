@@ -1,0 +1,41 @@
+---
+import { getLangFromUrl, type Lang } from '@/i18n/ui';
+const current: Lang = getLangFromUrl(Astro.url);
+const path = Astro.url.pathname;
+
+function swap(target: Lang) {
+  if (target === current) return path;
+  if (current === 'pt') {
+    return path
+      .replace(/^\/pt\/guias\//, '/en/guides/')
+      .replace(/^\/pt\/buscar/, '/en/search')
+      .replace(/^\/pt/, '/en');
+  }
+  return path
+    .replace(/^\/en\/guides\//, '/pt/guias/')
+    .replace(/^\/en\/search/, '/pt/buscar')
+    .replace(/^\/en/, '/pt');
+}
+---
+<div class="flex items-center gap-1 text-sm">
+  <a
+    href={swap('pt')}
+    class:list={[
+      'px-2.5 py-1 rounded-md transition-colors',
+      current === 'pt'
+        ? 'bg-arcane-500/20 text-arcane-300 border border-arcane-500/40'
+        : 'text-muted hover:text-starlight',
+    ]}
+    aria-current={current === 'pt' ? 'true' : undefined}
+  >PT</a>
+  <a
+    href={swap('en')}
+    class:list={[
+      'px-2.5 py-1 rounded-md transition-colors',
+      current === 'en'
+        ? 'bg-arcane-500/20 text-arcane-300 border border-arcane-500/40'
+        : 'text-muted hover:text-starlight',
+    ]}
+    aria-current={current === 'en' ? 'true' : undefined}
+  >EN</a>
+</div>
