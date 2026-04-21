@@ -70,11 +70,22 @@ const navItems = lang === 'pt' ? navPt : navPt; // EN nav will mirror PT for now
     <meta name="theme-color" content="#0B0820" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <script type="application/ld+json" set:html={jsonLd} />
+
+    <!-- Wowhead Tooltips -->
+    <script is:inline>
+      window.whTooltips = {
+        colorLinks:   true,
+        iconizeLinks: true,
+        renameLinks:  false,
+        iconSize:     'small',
+      };
+    </script>
+    <script is:inline src="https://wow.zamimg.com/widgets/power.js" async></script>
   </head>
   <body class="bg-midnight-bg">
     <Header showSidebarToggle={true} />
 
-    <div class="flex max-w-[1400px] mx-auto">
+    <div class="flex max-w-[1400px] mx-auto transition-all duration-250">
       <Sidebar navItems={navItems} currentPath={Astro.url.pathname} />
 
       <main class="flex-1 min-w-0 px-6 py-8 lg:py-10">

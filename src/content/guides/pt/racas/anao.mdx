@@ -1,6 +1,6 @@
 ---
 title: Anão
-description: Robustos e resistentes, os Anões são a escolha ideal para tanques e jogadores que priorizam sobrevivência e controle de condições.
+description: Guerreiros robustos das montanhas — Stoneform remove debuffs e concede imunidade temporária, tornando Anões excelentes em conteúdo difícil.
 icon: race_dwarf_male
 category: racas
 difficulty: iniciante
@@ -8,8 +8,9 @@ order: 20
 updated: 2026-04-21
 ---
 import Callout from '@/components/Callout.astro';
+import WowLink from '@/components/WowLink.astro';
 
-Forjados nas profundezas de Ironforge, os Anões são um povo guerreiro e explorador que preza pela tradição, pela cerveja e pela lealdade inabalável à Aliança. No campo de batalha, são conhecidos pela teimosia e por uma resistência fora do comum.
+Os Anões são um povo resistente e honrado das Montanhas de Khaz Modan, aliados históricos dos Humanos na Aliança. Conhecidos por sua engenharia avançada, sua cerveja de qualidade e sua determinação inabalável em batalha, os Anões possuem uma das racials de sobrevivência mais versáteis do jogo.
 
 ## Facção
 
@@ -17,40 +18,39 @@ Aliança
 
 ## Habilidades Raciais
 
-**Stoneform** — Remove todos os efeitos de Veneno, Doença e Sangramento, além de reduzir o dano recebido em 10% por 8 segundos. Um cooldown defensivo genuíno, especialmente valioso para tanques e healers em situações críticas.
+<WowLink type="spell" id={20594}>**Stoneform**</WowLink> — Remove todos os efeitos de Veneno, Doença e Sangramento e concede imunidade a esses efeitos por 8 segundos. Também reduz o dano recebido em 10% durante a duração. Excelente para conteúdo com mecânicas de DoT.
 
-**Explorer** — Ao escavar artefatos, sempre encontra o item de maior qualidade. Bônus útil para jogadores que fazem Archaeology.
+<WowLink type="spell" id={20596}>**Frost Resistance**</WowLink> — Reduz o dano de Frost recebido passivamente. Situacional mas útil em alguns encounters.
 
-**Gun Specialization** — Aumenta a chance de acerto crítico com armas de fogo. Embora seja um bônus menor, Caçadores Anões tiram proveito constante disso.
+<WowLink type="spell" id={2759}>**Treasure Finding**</WowLink> — Permite perceber tesouros escondidos. Curiosidade histórica, sem impacto competitivo.
 
-**Frost/Shadow/Nature Resistance** — Reduz dano recebido de magia dessas escolas. Passivo relevante em alguns encontros de raid com grande dano mágico.
+<WowLink type="spell" id={20864}>**Gun Specialization**</WowLink> — +1% de Crítico com armas de fogo. Bonus passivo para Caçadores.
 
-**Might of the Mountain** — Aumenta o dano e a cura de golpes críticos. Bônus passivo que escala bem para specs focadas em crit.
+<WowLink type="spell" id={20595}>**Mace Specialization**</WowLink> — +3 em Especialização com Maças. Menor impacto no conteúdo moderno.
 
-<Callout type="tip" title="Meta de Tanque">
-Stoneform é uma das melhores racials defensivas do jogo. Em raids de alto nível e Míticas+, poder remover um debuff de sangramento ou veneno crítico — sem gastar consumível — pode salvar uma run inteira.
+<Callout type="tip" title="Stoneform para Healers">
+<WowLink type="spell" id={20594}>Stoneform</WowLink> é especialmente valioso para healers em raids e M+. A imunidade temporária a Veneno, Doença e Sangramento permite ignorar mecânicas que normalmente exigiriam atenção do healer, liberando GCDs para curar aliados. Em dungeons M+ com muitos debuffs, pode ser a diferença.
 </Callout>
 
 ## Classes Disponíveis
 
-- Guerreiro
-- Paladino
-- Caçador
-- Ladino
-- Sacerdote
-- Xamã
-- Mago
-- Cavaleiro da Morte
-- Monge
+- <WowLink type="class" id={1}>Guerreiro</WowLink>
+- <WowLink type="class" id={2}>Paladino</WowLink>
+- <WowLink type="class" id={3}>Caçador</WowLink>
+- <WowLink type="class" id={4}>Ladino</WowLink>
+- <WowLink type="class" id={5}>Sacerdote</WowLink>
+- <WowLink type="class" id={7}>Xamã</WowLink>
+- <WowLink type="class" id={6}>Cavaleiro da Morte</WowLink>
+- <WowLink type="class" id={10}>Monge</WowLink>
 
 ## Lore
 
-Os Anões são descendentes dos Earthen, seres de pedra criados pelos Titãs para guardar as câmaras sagradas de Azeroth. Com o passar das eras, o processo de "carne" os transformou nos Anões que conhecemos hoje — menores, mas muito mais vitais e emocionais. Ironforge, a capital construída dentro da Grande Montanha de Dun Morogh, é uma das cidades mais antigas e impressionantes de todo o jogo.
+Os Anões são descendentes dos **Earthen** — construções de titã criadas pelo Panteão para guardar Azeroth. Após o advento da troika tróica (a curse que transformou alguns Earthen em Anões de verdade), eles estabeleceram sua civilização em Khaz Modan, centrando-se em Ironforge — uma das cidades mais impressionantes de Azeroth, esculpida dentro de uma montanha viva.
 
-Durante a Segunda e Terceira Guerras, os Anões lutaram lado a lado com Humanos e Elfos Noturnos, forjando uma aliança que persiste até hoje. O Rei Magni Bronzebarba, após se transformar em pedra ao tentar se comunicar com Azeroth, retornou como "Portador de Diamante" — um mensageiro da própria Alma do Mundo — e continua sendo uma figura central na narrativa de Warcraft.
+Magni Bronzebeard, o antigo Rei de Ironforge, se transformou em pedra ao tentar usar um antigo ritual Titan. Seu legado é uma das histórias mais tocantes do universo de WoW. Hoje, os Anões são representados por um Conselho dos Três Martelos, unindo os clãs Bronzebeard, Wildhammer e Dark Iron.
 
-Os clãs Bronzebarba, Toque Negro e Ferrolunar se uniram politicamente, mas ainda carregam rivalidades internas que dão profundidade à política anã.
+Em WoW Midnight, os Anões continuam como aliados indispensáveis da Aliança, com seus exploradores e arqueólogos frequentemente na vanguarda das descobertas mais importantes de Azeroth.
 
 ## Por que jogar?
 
-Escolha Anão se você quer jogar como **tanque ou healer** e precisa de um cooldown defensivo extra. Stoneform é especialmente valioso em conteúdo de alto nível. Para Caçadores que gostam de armas de fogo, o Gun Specialization também adiciona um toque a mais.
+Escolha Anão pelo <WowLink type="spell" id={20594}>Stoneform</WowLink> — uma das racials de utilidade mais fortes do jogo para conteúdo PvE com mecânicas de debuff, e também valioso em PvP para remover DoTs críticos. A estética robusta e o lore rico completam a escolha.

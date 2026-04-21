@@ -1,0 +1,157 @@
+---
+title: Forja das Sombras Arcanas
+description: Guia da dungeon Forja das Sombras Arcanas — uma fundição corrompida onde a magia arcana foi infectada pela Void.
+icon: achievement_challengemode_gold
+category: pve
+difficulty: intermediario
+order: 13
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+A Forja das Sombras Arcanas era uma das mais avançadas instalações de manufatura mágica de Quel'Thalas — um complexo industrial onde os artesãos élficos fundiam metal com magia arcana para criar armaduras, armas e construções encantadas. Quando a Void invadiu, a fundição foi contaminada do centro para fora: o metal derretido borbulha com energia sombria, os golems e construções se voltaram contra seus criadores, e a própria forja ganhou consciência sinistra.
+
+## Visão geral
+
+| | |
+|---|---|
+| **Localização** | Distrito industrial de Quel'Thalas |
+| **Bosses** | 3 |
+| **Tempo limite (M+)** | 35 minutos |
+| **Trash mínimo** | 100% |
+| **Dificuldades** | Normal, Heroico, Mítico, Mítico+ |
+
+<Callout type="lore" title="A corrupção da forja">
+Os Mestres Forjadores de Quel'Thalas juraram nunca abandonar suas obras — e cumpriram a promessa de forma macabra. Seus espíritos foram fundidos com o metal corrompido, criando construções semi-conscientes que guardam a fundição com fúria mecânica e mágica ao mesmo tempo.
+</Callout>
+
+## Trash importante
+
+**Operários Corrompidos** — Goblins e humanos que trabalhavam na forja. Usam *Lançamento de Escória* (projétil que aplica slow de 70%). Interrompa ou esquive dos projéteis.
+
+**Golems de Void** — Construções grandes e lentas com alto HP. Usam *Esmagar Arcano* (cone de dano na frente). Tanks devem posicioná-los de costas para o grupo.
+
+**Supervisores de Sombra** — Casters de elite que buffam todos os inimigos próximos com *Empoderamento de Void* (+50% de dano). Prioridade máxima de morte — ou interrompa o cast do buff.
+
+<Callout type="warning" title="Lava de Void">
+Em vários pontos da dungeon, o chão tem poças de lava corrompida por Void (cor roxa escura). Causam dano de Void ao longo do tempo — fique em cima apenas se absolutamente necessário. O Mestre-Forjador pode empur á-lo para dentro delas.
+</Callout>
+
+## Boss 1 — Mestre-Forjador Korthax
+
+*"A forja não cansa. A forja não sente. A forja... CONSOME."*
+
+Korthax era o mestre artesão responsável pela manutenção dos golems. Corrompido pela Void, ele se fundiu parcialmente com a sua maior criação — um golem colossal de metal arcano. Agora é metade homem, metade máquina, cheio de energia de Void que constrói até explodir.
+
+### Habilidades
+
+| Habilidade | Tipo | Descrição |
+|---|---|---|
+| **Acúmulo de Energia** | Mecânica central | Korthax acumula pilhas de *Energia de Void* (máx 100). A cada 10 segundos, ganha 10 pilhas. |
+| **Descarga** | Cast | Ao atingir 100 pilhas, lança uma *Descarga* que causa 80% da vida de todos em dano. Interrompa para resetar as pilhas para 0. |
+| **Golpe de Martelo** | Tanque | Ataque especial no tank causando dano massivo. A cada 3 golpes, aplica *Armadura Fundida* (reduz armadura em 25%, empilhável). |
+| **Fragmentos Metálicos** | AoE | Lança fragmentos de metal em todas as direções. Cada fragmento cria uma pequena poça de lava de Void onde cai. |
+| **Invocar Golem Menor** | Add | Convoca um Golem Menor a cada 30 segundos. Os golems menores explodem ao morrer causando dano em área pequena. |
+
+### Estratégia por função
+
+A mecânica central é o gerenciamento de *Acúmulo de Energia*. O grupo tem exatamente **10 segundos** entre cada acúmulo para interromper o cast de *Descarga* antes do próximo ciclo. Na prática: Korthax acumula energia continuamente, e a cada vez que a barra chega a 100, ele tenta conjurar *Descarga* — interrompa imediatamente.
+
+**Tanks:** Gerencie as stacks de *Armadura Fundida* — com 3 stacks, você precisa ser trocado (tank swap). Mantenha Korthax no centro da sala longe das poças de lava.
+
+**DPS:** Designem pelo menos 2 pessoas para fazer interrupt de *Descarga*. Os Golems Menores devem ser mortos mas **afastados** do grupo antes de explodirem — use habilidades de knockback se disponíveis.
+
+**Healers:** As explosões dos Golems Menores podem pegar múltiplos jogadores desprevenidos. Tenha um heal de emergência pronto quando um golem estiver baixo de HP.
+
+<Callout type="tip" title="Enrage">
+Korthax entra em frenesi após 5 minutos, dobrando sua velocidade de ataque. Em keys altas, use Heroism/Bloodlust no pull para garantir que ele caia antes disso.
+</Callout>
+
+## Boss 2 — Conselho dos Fundidores
+
+*Três vozes onde havia uma — os espíritos dos aprendizes se recusam a descansar.*
+
+O Conselho dos Fundidores é composto pelos três principais aprendizes de Korthax, que morreram tentando conter a corrupção da Void. Seus espíritos foram aprisionados em armaduras de metal fundido e agora guardam o coração da forja.
+
+- **Zharrok, o Ferreiro** — Tank pesado com alta vida e ataques físicos poderosos.
+- **Syla, a Encantadora** — Caster que conjura escudos e buffs nos aliados.
+- **Gaven, o Marceneiro** — Rogue que reaparece do nada para atacar jogadores aleatórios.
+
+### Mecânica central — Morte simultânea
+
+Os três membros do conselho **devem morrer dentro de 5 segundos um do outro**. Se um morrer muito antes dos outros, ele ressuscita com 30% de vida após 10 segundos e os sobreviventes ganham um buff de dano massivo.
+
+### Habilidades
+
+| Habilidade | Quem usa | Descrição |
+|---|---|---|
+| **Golpe Devastador** | Zharrok | Ataque poderoso no tank com knockback. |
+| **Escudo Arcano** | Syla | Aplica um escudo em Zharrok ou Gaven, absorvendo dano. Deve ser dispelado ou o alvo se torna invulnerável por 8 segundos. |
+| **Conjuração de Reforço** | Syla | Casta um buff que aumenta o dano de todos os aliados em 40%. Interrompa imediatamente. |
+| **Sombra Furtiva** | Gaven | Desaparece e reaparece atrás de um jogador aleatório (não-tank) causando dano massivo. |
+| **Fragmento Fundido** | Todos | Ao atingir 30% de vida, o membro do conselho lança fragmentos de metal em todas as direções (dano em área). |
+
+### Estratégia por função
+
+**Tanks:** Mantenha Zharrok longe dos outros dois membros para evitar que *Escudo Arcano* de Syla alcance ele facilmente. Gerencie o aggro de Gaven quando ele reaparecer.
+
+**DPS:** Distribua o DPS entre os três alvos para que cheguem a 0% de vida aproximadamente ao mesmo tempo. Uma estratégia comum é usar *damage capping* — DPS param de atacar o alvo mais baixo para esperar os outros chegarem ao mesmo nível.
+
+**Healers:** *Sombra Furtiva* de Gaven causa dano significativo em jogadores aleatórios. Tenha heals instantâneos prontos. Quando todos os três chegarem a 30%, as *Fragmentos Fundidos* simultâneos exigem um CD de grupo.
+
+<Callout type="warning" title="Escudo Arcano em timing errado">
+Se Syla colocar *Escudo Arcano* em um membro do conselho que está quase morrendo, você pode perder a sincronização de mortes. Designe alguém especificamente para fazer dispel de Syla ou interromper a *Conjuração de Reforço*.
+</Callout>
+
+## Boss 3 — Sombra da Forja
+
+*A forja não é apenas um lugar. Ela é um ser. E ela está com fome.*
+
+O boss final não é um ser vivo — é a própria forja corrompida, que ganhou consciência através da Void e agora trata os intrusos como impurezas a serem fundidas. A arena é a câmara central da forja, com fornos, correias transportadoras e piscinas de metal fundido.
+
+### Mecânica central — Setores aquecidos
+
+A arena é dividida em 6 setores. A cada 20 segundos, dois setores são "aquecidos" por fornos que o boss ativa — o chão nesses setores causa dano massivo por segundo. Os setores aquecidos mudam em um padrão rotativo que o grupo deve aprender.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Aquecimento de Setor** | Mecânica central — 2 setores ficam aquecidos (chão de fogo) por 20 segundos antes de rotacionar. |
+| **Jato de Metal Fundido** | Lança um cone de metal líquido em direção ao tank. Enorme dano — o tank deve usar CD defensivo. |
+| **Correia Transportadora** | Ativa as correias transportadoras — empurra todos os jogadores em uma direção específica. Resistir requer CCs ou dash abilities. |
+| **Explosão da Forja** | A cada 45 segundos, causa dano em área em todos os jogadores (dano de fogo). Use CDs de sobrevivência do grupo. |
+| **Construção de Emergência** | Invoca 2 Golems de Forja que devem ser mortos rapidamente antes de chegarem à câmara central. |
+
+### Estratégia por função
+
+**Tanks:** Conheça o padrão de rotação dos setores aquecidos de cor. Posicione o boss em um setor que está *prestes a esfriar* para maximizar o tempo antes de precisar se mover. Use CDs defensivos para cada *Jato de Metal Fundido*.
+
+**DPS:** Mate as *Construções de Emergência* rapidamente — se chegarem ao centro, elas explodem causando dano fatal ao grupo inteiro. Use burst AoE.
+
+**Healers:** *Correia Transportadora* pode empurrar jogadores para dentro de setores aquecidos. Esteja pronto para heals de emergência após cada ativação das correias. *Explosão da Forja* em 45s é previsível — use CD de grupo.
+
+<Callout type="lore" title="Vitória">
+Ao derrotar a Sombra da Forja, os fornos se apagam e o metal corrompido solidifica. Os espíritos dos artesãos elfos finalmente são libertados — e a forja começa a esfriar pela primeira vez em meses.
+</Callout>
+
+<Callout type="tip" title="Loot notável">
+A Sombra da Forja dropa a **Armadura da Forja Corrompida** (set de transmog com efeito de chamas de Void) e o **Martelo da Fundição Sombria** (arma de duas mãos com proc de fogo sombrio).
+</Callout>
+
+## Composição ideal
+
+| Slot | Recomendação | Motivo |
+|---|---|---|
+| Tank | Guerreiro Proteção | Múltiplos CDs para Jato de Metal Fundido e tank swap no Conselho |
+| Healer | Paladino Sagrado | Aura de Devoção ajuda na sobrevivência de *Explosão da Forja* |
+| DPS 1 | Monge Vento do Vento | Mobilidade para setores aquecidos + interrupt |
+| DPS 2 | Mago Fogo | AoE forte para Construções de Emergência e Conselho |
+| DPS 3 | Caçador Precisão | Single-target para Korthax + kite de adds |
+
+## Dicas de timer
+
+- **Melhor skip**: Pack de Supervisores antes do Boss 2 com Invisibilidade de Mago (economiza ~2 minutos)
+- **Pull maior seguro**: Golems de Void podem ser puxados em pares se o tank tiver CDs de mitigation
+- **Gargalo de tempo**: Boss 2 (Conselho) — grupos que não sincronizam mortes podem perder 5+ minutos com ressurreições
+- **Tempo ideal para keys altas**: Boss 1 em 8 min, Boss 2 em 20 min, Boss 3 em 32 min

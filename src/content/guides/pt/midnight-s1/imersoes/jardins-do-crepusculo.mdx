@@ -1,0 +1,100 @@
+---
+title: Jardins do Crepúsculo
+description: Imersão nos jardins reais de Quel'Thalas corrompidos — a beleza élfica transformada em pesadelo de trevas.
+icon: inv_misc_dungeon_key_01
+category: pve
+difficulty: iniciante
+order: 33
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+Os Jardins do Crepúsculo eram os jardins reais de Quel'Thalas — um espaço de meditação e beleza cuidadosamente cultivado por jardineiros élficos por gerações. Rosas de luz arcana, árvores milenares com folhas douradas, fontes que cantavam suavemente com magia encantada. Quando a Void os tocou, toda essa beleza foi distorcida: as rosas viraram espinhos de sombra, as árvores se retorceram em pesadelos vegetais, e as fontes derramam agora água corrompida de cor roxa. É uma das imersões visualmente mais impressionantes — e mais melancólicas.
+
+## Como chegar
+
+A entrada dos Jardins está nas coordenadas **[55, 48]** do mapa de Quel'Thalas, nas planícies centrais entre Silvermoon e a floresta. Um arco de pedra élfico coberto de Void marca a entrada — outrora dourado, agora roxo e negro.
+
+<Callout type="lore" title="O último jardineiro">
+Dentro dos Jardins, você encontrará o espírito de Thessara, a última jardineira élfica que permaneceu nos jardins tentando purificá-los sozinha. Ela foi corrompida pela Void ao longo do tempo, mas fragmentos de sua personalidade original ainda existem — e ela pode fornecer informações sobre os objetivos se você interagir com ela antes que a Void a consuma completamente.
+</Callout>
+
+## Estrutura — área aberta
+
+Ao contrário das outras imersões, os Jardins são uma área semi-aberta sem corredores lineares. O mapa é dividido em 4 seções:
+
+- **Jardim das Rosas** (sul)
+- **Bosque das Árvores Tortas** (oeste)
+- **Fonte Corrompida** (centro) — local do boss final
+- **Ruínas do Pavilhão** (norte) — área exploratória
+
+## Objetivos e Chaves do Cofre
+
+| Objetivo | Chaves | Localização |
+|---|---|---|
+| **Destruir as 5 Sementes de Trevas** | 1 chave | Espalhadas nas 4 seções |
+| **Purificar a Fonte Menor** | 1 chave | Bosque das Árvores Tortas |
+| **Coletar as Memórias de Thessara** | 1 chave | 3 fragmentos espalhados pelos jardins |
+
+<Callout type="tip" title="Memórias de Thessara">
+Os fragmentos de memória de Thessara são pequenas esferas roxas com contorno dourado. Ao coletá-los, você ouve breves narrações da jardineira sobre os jardins antes da corrupção. Além da chave, eles desbloqueiam um diálogo especial com Thessara antes do boss.
+</Callout>
+
+## Boss final — Thessara, Dama dos Jardins Sombrios
+
+Thessara é a boss final — a antiga jardineira completamente consumida pela Void. A luta acontece na Fonte Corrompida no centro dos jardins.
+
+### Habilidades de Thessara
+
+| Habilidade | Descrição |
+|---|---|
+| **Espinhos de Sombra** | Lança uma saraivada de espinhos em cone na frente dela. Fique na lateral ou atrás. |
+| **Raiz Corrompida** | Envolve um jogador em raízes de sombra por 4 segundos. Aliados podem quebrar atacando as raízes. |
+| **Florescência Sombria** | Cria um círculo de flores de Void no chão — area de dano por 15 segundos. Afaste o boss dessas áreas. |
+| **Névoa dos Jardins** | Reduz a visibilidade de todos para 5 metros por 8 segundos em Tiers mais altos. |
+| **Clamor das Trevas** | Dano em área moderado em todos os jogadores. Use CDs defensivos nos Tiers 7-8. |
+
+<Callout type="lore" title="Uma morte trágica">
+Se você coletou todas as Memórias de Thessara, uma cena especial ocorre antes da luta. Thessara reconhece brevemente os aventureiros, implora que a libertem, e então a Void a engole completamente. A luta em si é acompanhada de falas em que ela alterna entre a jardineira e a entidade Void.
+</Callout>
+
+## Variações por Tier
+
+### Variação Florescente (Tier 1-3)
+
+Os jardins no início da corrupção — plantas corrompidas são a principal ameaça, mas o ambiente ainda tem traços de beleza.
+
+- **Inimigos**: Arbustos de Void (se movem lentamente), Flores Carnívoras de Sombra, Fadas Corrompidas
+- **Ambiente**: Maioria das plantas ainda verdes com manchas de corrupção
+- **Mecânica especial**: Flores Carnívoras liberam pó de Void ao morrer — evite ficar em cima delas
+
+### Variação Infestada (Tier 4-6)
+
+Criaturas Void habitam os jardins — não apenas plantas, mas entidades que migraram da fissura.
+
+- **Inimigos novos**: Aranhas de Void, Fungos Ambulantes de Sombra, Espectros Vegetais
+- **Modificador especial**: *Infestação* — a cada 3 minutos, uma nuvem de esporos Void cobre uma das 4 seções por 2 minutos. Inimigos nessa seção ganham +25% de vida e dano. Priorize limpar essa seção ou evite-a.
+- **Dificuldade para solo**: Moderada — as infestações podem criar bolsões de inimigos muito perigosos
+
+### Variação Devastada (Tier 7-8)
+
+O jardim está em colapso dimensional — partes do ambiente literalmente desaparecem.
+
+- **Modificador especial**: *Erosão Dimensional* — a cada 90 segundos, uma seção aleatória do jardim "desaparece" por 30 segundos. Jogadores e inimigos dentro dessa seção são teleportados para uma posição aleatória no resto do jardim.
+- **Inimigos**: Versão máxima de todos os tipos anteriores + **Manifestações de Void** (grandes, alto dano)
+- **Dificuldade para solo**: Difícil — a erosão dimensional pode separar você de Brann e criar situações imprevisíveis
+
+<Callout type="warning" title="Erosão Dimensional">
+Quando uma seção vai sumir, um aviso visual aparece (o terreno começa a dissolver em partículas roxas). Saia da seção imediatamente se estiver lá. Jogadores teletransportados aleatoriamente podem cair em grupos de inimigos — prepare um CD defensivo ao ser teleportado.
+</Callout>
+
+## Dicas para solo
+
+- **Tier 1-4**: Brann como Dano — os jardins têm boa regeneração entre grupos de inimigos
+- **Tier 5-6**: Brann como Curador para lidar com as infestações da Variação Infestada
+- **Tier 7-8**: Brann como Curador obrigatório — a Erosão Dimensional e os inimigos fortes exigem suporte constante
+
+**Dicas gerais:**
+- Comece pelos objetivos das seções mais afastadas (Ruínas do Pavilhão) e trabalhe em direção ao centro — isso evita ter que recuar pela área mais perigosa (Fonte Corrompida) antes de estar pronto para o boss
+- As Sementes de Trevas ficam em pontos específicos no início de cada seção — fique atento ao aviso visual (orbe roxo flutuante)
+- Purificar a Fonte Menor (objetivo de chave) também remove uma aura de debuff da área do Bosque das Árvores — isso facilita muito a limpeza daquela seção

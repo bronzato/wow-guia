@@ -1,0 +1,98 @@
+---
+title: Torre da Vigília
+description: Imersão em uma torre de vigilância de Quel'Thalas corrompida — suba os andares e enfrente os guardiões corrompidos.
+icon: inv_misc_dungeon_key_01
+category: pve
+difficulty: iniciante
+order: 32
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+A Torre da Vigília é uma imersão vertical para **1-5 jogadores** localizada na costa norte de Quel'Thalas. Esta torre de sete andares foi construída para monitorar o mar e detectar invasões — mas quando a Void chegou pelo oceano, os Farstriders que a guarneciam foram corrompidos um por um, de cima para baixo. Agora, o grupo deve subir todos os andares e chegar ao topo para desfazer a corrupção.
+
+## Como chegar
+
+A entrada da Torre está nas coordenadas **[28, 35]** do mapa de Quel'Thalas, diretamente na costa norte. A torre é visível a distância — uma estrutura élfica alta com janelas que brilham em roxo.
+
+<Callout type="lore" title="Os Vigias Caídos">
+Dentro da Torre, placas de nomes em cada andar identificam os Farstriders que foram estacionados lá. À medida que você sobe, os nomes nas placas tornam-se cada vez menos legíveis — como se a Void estivesse apagando a história dos que moram ali.
+</Callout>
+
+## Estrutura vertical
+
+A Torre da Vigília tem 6 andares exploráveis + o terraço (boss final). Cada andar tem um objetivo específico:
+
+| Andar | Objetivo | Chave |
+|---|---|---|
+| 1º Andar | Eliminar o Sargento Corrompido | — |
+| 2º Andar | Destruir os 3 cristais de Void nas janelas | 1 chave |
+| 3º Andar | Ativar o Farol de Resistência (mecanismo) | 1 chave |
+| 4º Andar | Encontrar e proteger o Farstrider Sobrevivente por 60 segundos | 1 chave |
+| 5º Andar | Eliminar todos os inimigos no tempo (45 segundos) | — |
+| 6º Andar | Travessia — acesso ao terraço | — |
+| Terraço | Boss final | — |
+
+<Callout type="tip" title="O Farstrider Sobrevivente">
+No 4º andar, o NPC do Farstrider é frágil — ele tem apenas 20% da sua vida máxima. Posicione-o em um canto e elimine os adds que chegam em ondas antes que cheguem a ele. Brann como Curador ajuda a mantê-lo vivo nos Tiers mais altos.
+</Callout>
+
+## Boss final — Vigia do Firmamento
+
+O guardião do terraço é o Vigia do Firmamento — o comandante da guarnição, corrompido e transformado em um ser entre humano e entidade Void.
+
+### Habilidades do Vigia
+
+| Habilidade | Descrição |
+|---|---|
+| **Flecha Sombria** | Ataque à distância poderoso. Em grupo, mira o jogador mais longe do boss. Em solo, mira aleatoriamente. |
+| **Vento do Terraço** | Cria uma rajada de vento que empurra jogadores em direção às bordas do terraço (queda fatal). Segure-se atrás de obstáculos ou use habilidades de anti-knockback. |
+| **Invocar Sentinelas** | Convoca 2 Farstriders Corrompidos a cada 30 segundos. Devem ser mortos antes que disparem *Saraivada de Flechas* (AoE letal). |
+| **Marcação da Void** | Aplica uma marca em um jogador que após 5 segundos cria uma explosão em área. Afaste-se do grupo. |
+
+## Variações por Tier
+
+### Variação Patrulha (Tier 1-3)
+
+A torre no estado base, com os inimigos seguindo rotas de patrulha normais.
+
+- **Inimigos**: Farstriders Corrompidos, Arqueiros de Void, Sentinelas de Pedra
+- **Ambiente**: Torre intacta com boa mobilidade
+- **Dificuldade para solo**: Muito fácil
+
+### Variação Sitiada (Tier 4-6)
+
+A torre está sob ataque ativo — forças Void vêm do exterior em ondas enquanto o grupo tenta subir.
+
+- **Modificador especial**: A cada 90 segundos, uma **Onda de Assalto** chega pelas janelas — 4-6 inimigos de Void que devem ser eliminados antes de continuar
+- **Inimigos**: Versões mais resistentes + Invasores da Void (inimigos novos com alta mobilidade)
+- **Ambiente**: Janelas quebradas permitem entrada de vento que reduz a velocidade de movimento em 20% nos andares 3-5
+- **Dificuldade para solo**: Moderada — as ondas de assalto interrompem o ritmo
+
+<Callout type="tip" title="Ondas de Assalto">
+Quando uma Onda de Assalto se aproximar, ouça o alerta sonoro (trombeta invertida) e prepare seus CDs de AoE. Os invasores chegam rápido mas têm pouco HP — burst AoE os elimina antes que causem problemas.
+</Callout>
+
+### Variação Invertida (Tier 7-8)
+
+A mais narrativamente interessante — o grupo começa no TOPO da torre e desce.
+
+- **Modificador especial**: A Void corrompeu a base da torre primeiro — os andares inferiores são os mais perigosos; os superiores são mais "seguros" (mas não muito)
+- **Boss inicial**: O **Vigia do Firmamento** está no terraço (onde você começa). A luta é a mesma mas como primeiro encontro, sem aquecimento
+- **Inimigos**: Os andares mais baixos têm inimigos com maior HP e dano; os mais altos têm inimigos mais fracos mas mais numerosos
+- **Objetivo**: Alcançar a base da torre (Andar 1) e ativar o mecanismo de purificação
+
+<Callout type="warning" title="O Vigia como primeiro boss">
+Na Variação Invertida, você enfrenta o boss *antes* de completar os objetivos de chave. Isso significa que você não tem chaves ao chegar ao Curio Coffer (no Andar 1) — a menos que complete os objetivos dos andares intermediários enquanto desce. Planeje a rota.
+</Callout>
+
+## Dicas para solo
+
+- **Tier 1-4**: Brann como Dano ou Curador — a torre é linear e permite recuperação entre andares
+- **Tier 5-6**: Brann como Curador para as ondas de assalto na Variação Sitiada
+- **Tier 7-8**: Brann como Tanque se você for caster; como Curador se for DPS físico
+
+**Dicas gerais:**
+- Cada andar tem uma área de "descanso" entre os objetivos — aproveite para recuperar HP e mana antes do próximo
+- Na Variação Sitiada, não suba para o próximo andar enquanto a Onda de Assalto ainda estiver ativa no andar atual
+- O Vento do Terraço do boss final pode ser anulado se você ficar atrás das pedras decorativas do terraço

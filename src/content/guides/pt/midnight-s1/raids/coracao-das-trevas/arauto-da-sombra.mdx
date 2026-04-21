@@ -1,0 +1,93 @@
+---
+title: Arauto da Sombra
+description: Boss 1 de O Coração das Trevas — um mensageiro da Void que serve de guardião do portão.
+icon: achievement_boss_archaedas
+category: pve
+difficulty: intermediario
+order: 22
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+O Arauto da Sombra é o primeiro guardião do Coração das Trevas — um mensageiro enviado pelo Plano da Void para anunciar a chegada da corrupção e garantir que ninguém adentre o nexo sem primeiro ser destruído. Não é uma criatura de Azeroth — é uma entidade que existe entre os planos, sem forma permanente, assumindo o aspecto de um anjo sombrio de asas de névoa.
+
+## Lore
+
+O Arauto foi o primeiro emissário da Void a atravessar a fissura sob Quel'Thalas. Por décadas, ele trabalhou silenciosamente ao lado de Aethos, o Arquivista, corrompendo gradualmente as fundações mágicas de Silvermoon. Quando a invasão começou, o Arauto assumiu seu posto de guardião — uma última linha de defesa antes do Coração das Trevas em si.
+
+*"Vocês vieram testemunhar o fim de Quel'Thalas? Que presente. Que tragédia. Que... inevitabilidade."*
+
+<Callout type="lore" title="O Arauto e Aethos">
+Durante a luta, o Arauto ocasionalmente menciona Aethos — revelando fragmentos da traição que levou à invasão da Void. Esses diálogos são parte da progressão narrativa da raid.
+</Callout>
+
+## Overview da luta
+
+O Arauto da Sombra é uma luta de introdução — projetada para apresentar as mecânicas centrais da raid (gerenciamento de debuffs, posicionamento e interrupts) sem a complexidade extrema dos bosses posteriores.
+
+A luta tem uma **fase única** com habilidades que escalam em frequência conforme o boss perde vida. Não há transição de fase formal — mas em 30% de vida, o Arauto entra em um estado de fúria crescente que aumenta a pressão sobre o grupo.
+
+## Habilidades
+
+| Habilidade | Tipo | Descrição |
+|---|---|---|
+| **Mensagem das Trevas** | Cast interrompível | O Arauto canaliza uma mensagem da Void que causa dano em área em todos os jogadores. 2,5 segundos de cast — **interrompa sempre**. |
+| **Asas de Névoa** | Posicionamento | Expande as asas, criando zonas de dano em ambos os lados. Os jogadores devem ficar na frente ou atrás do boss. |
+| **Marca do Emissário** | Debuff | Aplica uma marca em 2 jogadores aleatórios. Após 8 segundos, a marca explode causando dano em área de 5 metros. Afaste-se do grupo. |
+| **Voo das Sombras** | Mobilidade | O Arauto levanta voo por 4 segundos, tornando-se inacessível. Ao pousar, causa dano em área na posição de aterrissagem. Saia da marca. |
+| **Eco da Void** | AoE | Envia ondas concêntricas de energia Void a partir do boss. Há lacunas entre as ondas — encontre-as e não se mova durante as ondas. |
+| **Clamor das Trevas** | Enrage | Em 30% de vida, o Arauto entra em fúria: velocidade de cast aumenta 40%, Asas de Névoa ficam permanentes. Use CDs ofensivos. |
+| **Grito do Emissário** | Limpeza de grupo | Ao atingir 15% de vida, causa dano massivo em toda a raid. Use CD de grupo. |
+
+## Estratégia por função
+
+### Tank
+
+- Posicione o Arauto no centro da sala, de frente para o grupo.
+- Quando *Asas de Névoa* estiver ativo, mova o boss para que o grupo fique claramente na frente ou atrás.
+- Não há tank swap — apenas um tank é necessário para este boss.
+- Use CDs defensivos para os períodos após o *Clamor das Trevas* (30%).
+
+### Healer
+
+- *Marca do Emissário* em dois jogadores é sua maior prioridade de monitoramento. Se não saírem do grupo, a explosão pode matar múltiplos jogadores.
+- Prepare um CD de grupo para o *Grito do Emissário* em 15%.
+- O dano de raid é moderado mas constante — mantenha HoTs ativos em todos os membros.
+
+### DPS
+
+- Designar **dois interruptores** para *Mensagem das Trevas* antes da luta — nunca deixe esse cast completar.
+- Quando você receber *Marca do Emissário*, mova-se imediatamente para longe do grupo. Depois que a marca expirar, retorne.
+- Em 30%, use todos os CDs ofensivos disponíveis para terminar a luta rapidamente.
+
+<Callout type="tip" title="Posicionamento para Asas de Névoa">
+Uma dica de posicionamento simples: sempre fique na frente do boss (da perspectiva do tank). Quando *Asas de Névoa* ativar, a zona de perigo está exatamente onde as asas se abrem — perpendicular ao boss. Ficar na frente é sempre seguro.
+</Callout>
+
+## Fase de enrage (30%)
+
+Quando o Arauto atinge 30%, *Clamor das Trevas* ativa e as mecânicas aceleram:
+
+- *Mensagem das Trevas* começa a ser usada a cada 10 segundos (era 20 segundos)
+- *Asas de Névoa* fica permanente — o grupo precisa se ajustar ao posicionamento restrito
+- *Eco da Void* fica mais rápido
+
+Use **Heroism/Bloodlust** em 30% para garantir que o boss caia antes que o dano de raid se torne incontrolável.
+
+<Callout type="warning" title="Enrage timer">
+O Arauto tem um enrage timer hard de 6 minutos. Grupos com DPS baixo podem ser impedidos de completar a luta. O ilvl mínimo recomendado para Normal é 625.
+</Callout>
+
+## Loot notável
+
+| Item | Tipo | Classe |
+|---|---|---|
+| **Manto do Emissário das Trevas** | Capa | Todas |
+| **Adaga do Mensageiro Sombrio** | Adaga de uma mão | Ladino, Monge, Druida |
+| **Anel da Void Sussurrante** | Anel | Todas |
+| **Amuleto do Arauto Caído** | Colar | Todas |
+| **Espauletes de Asas de Névoa** | Ombros | Caster |
+
+<Callout type="lore" title="Após a morte">
+Ao morrer, o Arauto se dissolve em névoa sombria — mas suas últimas palavras aludem ao que espera o grupo mais a fundo: *"O Coração das Trevas... vos aguarda. E a Sombra Eterna... vos conhece melhor do que vocês a si mesmos."*
+</Callout>

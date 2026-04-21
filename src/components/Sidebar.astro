@@ -5,7 +5,7 @@ import WowIcon from './WowIcon.astro';
 
 interface Props {
   navItems: NavGroup[];
-  currentPath: string; // e.g. '/pt/guias/racas/humano/'
+  currentPath: string;
 }
 
 const { navItems, currentPath } = Astro.props;
@@ -24,124 +24,156 @@ function isOpen(group: NavGroup): boolean {
   if (group.href && isActive(group.href)) return true;
   return containsActive(group);
 }
-
-function renderItems(items: NavEntry[], depth = 0): string {
-  // Rendered as Astro template below; this function not used
-  return '';
-}
 ---
 
-<nav
-  id="sidebar"
-  class="sidebar fixed inset-y-0 left-0 z-30 w-64 bg-midnight-surface/95 backdrop-blur-xl
-         border-r border-midnight-border overflow-y-auto pt-16
-         transform -translate-x-full transition-transform duration-300
-         lg:static lg:translate-x-0 lg:pt-0 lg:z-auto lg:min-h-0"
-  aria-label="Navegação"
->
-  <div class="py-4 px-2">
-    {navItems.map((section) => (
-      <details open={isOpen(section)} class="sidebar-section group">
-        <summary class="sidebar-summary flex items-center gap-2 px-3 py-2 cursor-pointer rounded-lg
-                        text-xs font-display uppercase tracking-widest text-arcane-300
-                        hover:bg-midnight-elevated list-none select-none">
-          <svg class="sidebar-chevron w-3 h-3 flex-shrink-0 transition-transform duration-200 text-muted"
-               viewBox="0 0 12 12" fill="none">
-            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-          {section.icon && (
-            <WowIcon icon={section.icon} size={16} alt="" class="opacity-80" />
-          )}
-          <span>{section.label}</span>
-        </summary>
+<!-- Wrapper que controla largura no desktop -->
+<div id="sidebar-wrapper" class="sidebar-wrapper flex-shrink-0 relative">
 
-        <div class="mt-1 ml-2 space-y-0.5">
-          {section.items.map((item) => (
-            isGroup(item) ? (
-              <details open={isOpen(item as NavGroup)} class="sidebar-subsection">
-                <summary class="sidebar-summary flex items-center gap-2 px-3 py-1.5 cursor-pointer
-                                rounded-md text-xs font-medium text-muted hover:text-starlight
-                                hover:bg-midnight-elevated list-none select-none">
-                  <svg class="sidebar-chevron w-2.5 h-2.5 flex-shrink-0 transition-transform duration-200"
-                       viewBox="0 0 12 12" fill="none">
-                    <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                  </svg>
-                  <span>{(item as NavGroup).label}</span>
-                </summary>
+  <!-- Sidebar real -->
+  <nav
+    id="sidebar"
+    class="sidebar-nav fixed inset-y-0 left-0 z-30 w-64 bg-midnight-surface/95 backdrop-blur-xl
+           border-r border-midnight-border overflow-y-auto pt-16
+           transform -translate-x-full transition-transform duration-300
+           lg:sticky lg:top-0 lg:h-screen lg:translate-x-0 lg:pt-4 lg:z-auto
+           lg:transition-none"
+    aria-label="Navegação"
+  >
+    <!-- Botão de colapso (desktop only) -->
+    <button
+      id="sidebar-collapse-btn"
+      class="hidden lg:flex absolute top-3 right-2 z-10 items-center justify-center
+             w-6 h-6 rounded-md text-muted hover:text-starlight hover:bg-midnight-elevated
+             transition-colors"
+      title="Recolher menu"
+      aria-label="Recolher menu lateral"
+    >
+      <svg id="collapse-icon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
 
-                <div class="mt-0.5 ml-3 space-y-0.5">
-                  {(item as NavGroup).items.map((child) => (
-                    isGroup(child) ? (
-                      // Level 3 group (e.g., raid → bosses)
-                      <details open={isOpen(child as NavGroup)} class="sidebar-subsection">
-                        <summary class="sidebar-summary flex items-center gap-1.5 px-2.5 py-1.5
-                                        cursor-pointer rounded-md text-xs text-muted
-                                        hover:text-starlight hover:bg-midnight-elevated list-none select-none">
-                          <svg class="sidebar-chevron w-2 h-2 flex-shrink-0 transition-transform duration-200"
-                               viewBox="0 0 12 12" fill="none">
-                            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                          </svg>
-                          <span>{(child as NavGroup).label}</span>
-                        </summary>
-                        <div class="mt-0.5 ml-3 space-y-0.5">
-                          {(child as NavGroup).items.map((leaf) => !isGroup(leaf) && (
-                            <a
-                              href={leaf.href}
-                              class:list={[
-                                'sidebar-leaf block px-2.5 py-1.5 rounded-md text-xs transition-colors',
-                                isActive(leaf.href)
-                                  ? 'bg-arcane-500/20 text-arcane-300 border-l-2 border-arcane-500'
-                                  : 'text-muted hover:text-starlight hover:bg-midnight-elevated',
-                              ]}
-                            >
-                              {leaf.label}
-                            </a>
-                          ))}
-                        </div>
-                      </details>
-                    ) : (
-                      <a
-                        href={(child as any).href}
-                        class:list={[
-                          'sidebar-leaf flex items-center gap-2 px-2.5 py-1.5 rounded-md text-xs transition-colors',
-                          isActive((child as any).href)
-                            ? 'bg-arcane-500/20 text-arcane-300 border-l-2 border-arcane-500'
-                            : 'text-muted hover:text-starlight hover:bg-midnight-elevated',
-                        ]}
-                      >
-                        {(child as any).icon && (
-                          <WowIcon icon={(child as any).icon} size={14} alt="" class="opacity-70 flex-shrink-0" />
-                        )}
-                        {(child as any).label}
-                      </a>
-                    )
-                  ))}
-                </div>
-              </details>
-            ) : (
-              <a
-                href={(item as any).href}
-                class:list={[
-                  'sidebar-leaf flex items-center gap-2 px-3 py-1.5 rounded-md text-xs transition-colors',
-                  isActive((item as any).href)
-                    ? 'bg-arcane-500/20 text-arcane-300 border-l-2 border-arcane-500 pl-2.5'
-                    : 'text-muted hover:text-starlight hover:bg-midnight-elevated',
-                ]}
-              >
-                {(item as any).icon && (
-                  <WowIcon icon={(item as any).icon} size={14} alt="" class="opacity-70 flex-shrink-0" />
-                )}
-                {(item as any).label}
-              </a>
-            )
-          ))}
-        </div>
-      </details>
-    ))}
-  </div>
-</nav>
+    <div class="py-4 px-2">
+      {navItems.map((section) => (
+        <details open={isOpen(section)} class="sidebar-section group">
+          <summary class="sidebar-summary flex items-center gap-2 px-3 py-2 cursor-pointer rounded-lg
+                          text-xs font-display uppercase tracking-widest text-arcane-300
+                          hover:bg-midnight-elevated list-none select-none">
+            <svg class="sidebar-chevron w-3 h-3 flex-shrink-0 transition-transform duration-200 text-muted"
+                 viewBox="0 0 12 12" fill="none">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            {section.icon && (
+              <WowIcon icon={section.icon} size={16} alt="" class="opacity-80" />
+            )}
+            <span>{section.label}</span>
+          </summary>
 
-<!-- Overlay para mobile -->
+          <div class="mt-1 ml-2 space-y-0.5">
+            {section.items.map((item) => (
+              isGroup(item) ? (
+                <details open={isOpen(item as NavGroup)} class="sidebar-subsection">
+                  <summary class="sidebar-summary flex items-center gap-2 px-3 py-1.5 cursor-pointer
+                                  rounded-md text-xs font-medium text-muted hover:text-starlight
+                                  hover:bg-midnight-elevated list-none select-none">
+                    <svg class="sidebar-chevron w-2.5 h-2.5 flex-shrink-0 transition-transform duration-200"
+                         viewBox="0 0 12 12" fill="none">
+                      <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    {(item as NavGroup).icon && (
+                      <WowIcon icon={(item as NavGroup).icon!} size={14} alt="" class="opacity-70 flex-shrink-0" />
+                    )}
+                    <span>{(item as NavGroup).label}</span>
+                  </summary>
+
+                  <div class="mt-0.5 ml-3 space-y-0.5">
+                    {(item as NavGroup).items.map((child) => (
+                      isGroup(child) ? (
+                        <details open={isOpen(child as NavGroup)} class="sidebar-subsection">
+                          <summary class="sidebar-summary flex items-center gap-1.5 px-2.5 py-1.5
+                                          cursor-pointer rounded-md text-xs text-muted
+                                          hover:text-starlight hover:bg-midnight-elevated list-none select-none">
+                            <svg class="sidebar-chevron w-2 h-2 flex-shrink-0 transition-transform duration-200"
+                                 viewBox="0 0 12 12" fill="none">
+                              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            <span>{(child as NavGroup).label}</span>
+                          </summary>
+                          <div class="mt-0.5 ml-3 space-y-0.5">
+                            {(child as NavGroup).items.map((leaf) => !isGroup(leaf) && (
+                              <a
+                                href={leaf.href}
+                                class:list={[
+                                  'sidebar-leaf block px-2.5 py-1.5 rounded-md text-xs transition-colors',
+                                  isActive(leaf.href)
+                                    ? 'bg-arcane-500/20 text-arcane-300 border-l-2 border-arcane-500'
+                                    : 'text-muted hover:text-starlight hover:bg-midnight-elevated',
+                                ]}
+                              >
+                                {leaf.label}
+                              </a>
+                            ))}
+                          </div>
+                        </details>
+                      ) : (
+                        <a
+                          href={(child as any).href}
+                          class:list={[
+                            'sidebar-leaf flex items-center gap-2 px-2.5 py-1.5 rounded-md text-xs transition-colors',
+                            isActive((child as any).href)
+                              ? 'bg-arcane-500/20 text-arcane-300 border-l-2 border-arcane-500'
+                              : 'text-muted hover:text-starlight hover:bg-midnight-elevated',
+                          ]}
+                        >
+                          {(child as any).icon && (
+                            <WowIcon icon={(child as any).icon} size={14} alt="" class="opacity-70 flex-shrink-0" />
+                          )}
+                          {(child as any).label}
+                        </a>
+                      )
+                    ))}
+                  </div>
+                </details>
+              ) : (
+                <a
+                  href={(item as any).href}
+                  class:list={[
+                    'sidebar-leaf flex items-center gap-2 px-3 py-1.5 rounded-md text-xs transition-colors',
+                    isActive((item as any).href)
+                      ? 'bg-arcane-500/20 text-arcane-300 border-l-2 border-arcane-500 pl-2.5'
+                      : 'text-muted hover:text-starlight hover:bg-midnight-elevated',
+                  ]}
+                >
+                  {(item as any).icon && (
+                    <WowIcon icon={(item as any).icon} size={14} alt="" class="opacity-70 flex-shrink-0" />
+                  )}
+                  {(item as any).label}
+                </a>
+              )
+            ))}
+          </div>
+        </details>
+      ))}
+    </div>
+  </nav>
+
+  <!-- Botão flutuante para re-abrir (desktop, quando sidebar colapsada) -->
+  <button
+    id="sidebar-expand-btn"
+    class="hidden fixed left-0 top-1/2 -translate-y-1/2 z-40
+           w-5 h-14 bg-midnight-surface border border-l-0 border-midnight-border
+           rounded-r-lg text-muted hover:text-arcane-300 hover:bg-midnight-elevated
+           transition-colors items-center justify-center"
+    title="Expandir menu"
+    aria-label="Expandir menu lateral"
+  >
+    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+</div>
+
+<!-- Overlay mobile -->
 <div
   id="sidebar-overlay"
   class="fixed inset-0 z-20 bg-midnight-bg/70 backdrop-blur-sm hidden lg:hidden"
@@ -149,6 +181,16 @@ function renderItems(items: NavEntry[], depth = 0): string {
 ></div>
 
 <style>
+  /* Wrapper que anima a largura no desktop */
+  .sidebar-wrapper {
+    width: 256px;
+    transition: width 0.25s ease;
+  }
+  .sidebar-wrapper.collapsed {
+    width: 0;
+  }
+
+  /* Chevrons dos details */
   details.sidebar-section > summary .sidebar-chevron {
     transform: rotate(-90deg);
   }
@@ -159,19 +201,46 @@ function renderItems(items: NavEntry[], depth = 0): string {
   details.sidebar-subsection > summary .sidebar-chevron {
     transform: rotate(-90deg);
   }
-  /* Remove o marcador padrão de details */
   details > summary { list-style: none; }
   details > summary::-webkit-details-marker { display: none; }
 </style>
 
 <script>
+  const wrapper = document.getElementById('sidebar-wrapper');
   const sidebar = document.getElementById('sidebar');
   const overlay = document.getElementById('sidebar-overlay');
+  const collapseBtn = document.getElementById('sidebar-collapse-btn');
+  const expandBtn = document.getElementById('sidebar-expand-btn');
 
-  // Toggle aberto via botão do header (dispara evento)
+  const STORAGE_KEY = 'sidebar-collapsed';
+
+  // ── Desktop collapse ──────────────────────────────────────────
+  function isDesktop() {
+    return window.innerWidth >= 1024;
+  }
+
+  function setSidebarCollapsed(collapsed: boolean) {
+    wrapper?.classList.toggle('collapsed', collapsed);
+    if (expandBtn) {
+      expandBtn.style.display = collapsed && isDesktop() ? 'flex' : 'none';
+    }
+    localStorage.setItem(STORAGE_KEY, String(collapsed));
+  }
+
+  // Restaurar estado salvo ao carregar
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved === 'true' && isDesktop()) {
+    setSidebarCollapsed(true);
+  }
+
+  collapseBtn?.addEventListener('click', () => setSidebarCollapsed(true));
+  expandBtn?.addEventListener('click', () => setSidebarCollapsed(false));
+
+  // ── Mobile overlay ────────────────────────────────────────────
   window.addEventListener('toggle-sidebar', () => {
+    if (isDesktop()) return; // no desktop só usa o botão próprio
     const open = sidebar?.classList.toggle('-translate-x-full');
-    overlay?.classList.toggle('hidden');
+    overlay?.classList.toggle('hidden', open);
   });
 
   overlay?.addEventListener('click', () => {

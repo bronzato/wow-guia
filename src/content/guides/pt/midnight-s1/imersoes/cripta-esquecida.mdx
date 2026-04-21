@@ -1,0 +1,93 @@
+---
+title: Cripta Esquecida
+description: Imersão ambientada em uma antiga cripta de Quel'Thalas — explore corredores infestados de mortos-vivos corrompidos pela Void.
+icon: inv_misc_dungeon_key_01
+category: pve
+difficulty: iniciante
+order: 31
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+A Cripta Esquecida é uma imersão para **1-5 jogadores** localizada nas colinas ao sul de Silvermoon City. Esta antiga necrópole foi construída pelos primeiros habitantes de Quel'Thalas para abrigar os mortos de suas guerras fundacionais. Com a chegada da Void, os mortos repousando em seus sarcófagos foram corrompidos e ressurgem como servos das trevas.
+
+## Como chegar
+
+A entrada da Cripta Esquecida está nas coordenadas **[48, 72]** do mapa de Quel'Thalas — uma porta de pedra coberta de runas élficas na encosta de uma colina arborizada. Um portal de pedra com o ícone de Imersão marca a entrada.
+
+<Callout type="lore" title="A história da Cripta">
+Segundo os arquivos élficos, a Cripta Esquecida foi selada há 800 anos após uma praga que matou centenas de soldados durante uma guerra civil interna. Os Elfos do Sangue nunca voltaram para recolher os corpos — e os nomes dos sepultados aqui foram apagados dos registros históricos.
+</Callout>
+
+## Objetivos internos e Chaves do Cofre
+
+Dentro da Cripta, há 3 objetivos que concedem **Chaves do Cofre**:
+
+| Objetivo | Chaves | Localização |
+|---|---|---|
+| **Destruir o Altar da Corrupção** | 1 chave | Câmara central da cripta |
+| **Coletar os 5 Cristais de Almas** | 1 chave | Espalhados pelos 3 corredores |
+| **Libertar o Espírito do Capitão** | 1 chave | Câmara secreta no nordeste |
+
+<Callout type="tip" title="O espírito do Capitão">
+O terceiro objetivo (câmara secreta) está atrás de uma parede destrutível no corredor nordeste. Procure uma área da parede que soa oco (indicação visual: rachadura na pedra). Destrua a parede para acessar a câmara e o espírito.
+</Callout>
+
+## Boss final — Senescal Morvath
+
+O guardião final da Cripta é o Senescal Morvath — o fantasma do intendente que cuidava da cripta em vida. Corrompido pela Void, ele protege o nexo de energia que ressuscita os mortos.
+
+### Habilidades do Senescal Morvath
+
+| Habilidade | Descrição |
+|---|---|
+| **Olhar das Trevas** | Mira em um jogador e lança um raio de Void. Mova-se lateralmente para evitar. |
+| **Invocar Mortos** | Convoca 3 esqueletos que devem ser mortos em 10 segundos. Em Tiers mais altos, os esqueletos são mais resistentes. |
+| **Maldição da Cripta** | Aplica um debuff que reduz todos os stats em 20% por 10 segundos. Em solo, Brann pode dispelá-lo se configurado como Curador. |
+| **Grito Espectral** | Causa dano de Void em área moderado em todos os jogadores. Em Tiers altos, pode matar jogadores com HP baixo. |
+
+## Variações por Tier
+
+### Variação Normal (Tier 1-3)
+
+A cripta em seu estado "base" — mortos-vivos padrão, sem modificadores especiais.
+
+- **Inimigos**: Esqueletos, Zumbis de Void, Espectros básicos
+- **Ambiente**: Corredores retos e previsíveis com boa visibilidade
+- **Dificuldade para solo**: Muito fácil com Brann como Curador
+
+### Variação Profunda (Tier 4-6)
+
+A Void corrompeu as partes mais profundas da cripta, abrindo uma área secreta abaixo da câmara principal.
+
+- **Novidade**: Uma escada na câmara central leva a uma **Câmara Profunda** — área bônus com um mini-boss adicional e um quarto baú de recompensa extra.
+- **Inimigos**: Versões mais resistentes + **Fungos de Void** (criaturas novas que explodem ao morrer causando dano em área)
+- **Dificuldade para solo**: Moderada — os fungos podem surpreender jogadores que usam AoE descuidado
+
+<Callout type="tip" title="A Câmara Profunda">
+O mini-boss da Câmara Profunda é opcional, mas dropa um item adicional e uma *Chave Especial do Cofre* que abre o baú bônus do Curio Coffer final. Vale muito a pena se você tiver HP suficiente.
+</Callout>
+
+### Variação Amaldiçoada (Tier 7-8)
+
+A versão mais perigosa da Cripta. Um campo de Void permanente permeia toda a cripta.
+
+- **Modificador especial**: *Aura da Cripta* — todos os jogadores recebem 2% de dano de Void por segundo enquanto estiverem dentro da imersão. Sair da área não remove o efeito — é constante.
+- **Inimigos**: Mais agressivos, mais rápidos, com mais HP
+- **Ambiente**: A cripta está parcialmente desabando — pedras caem periodicamente em posições aleatórias (saia das marcas vermelhas)
+- **Dificuldade para solo**: Difícil — a *Aura da Cripta* pressiona o healer constantemente
+
+<Callout type="warning" title="Gerenciando a Aura da Cripta">
+Em Tier 7-8, a *Aura da Cripta* é o inimigo silencioso. Em 10 minutos de imersão, ela causou mais de 100% da sua vida máxima em dano. Brann como Curador é quase obrigatório solo, e você deve completar os objetivos com eficiência para minimizar o tempo dentro da cripta.
+</Callout>
+
+## Dicas para solo
+
+- **Tier 1-4**: Brann como Curador ou Dano — ambos funcionam bem
+- **Tier 5-6**: Brann como Curador recomendado para DPS puro; Brann como Dano funciona para tanks e specs com self-healing
+- **Tier 7-8**: Brann como Curador é quase obrigatório para a maioria das specs
+
+**Dicas gerais:**
+- Não pule os objetivos da Chave — sem chaves, o Curio Coffer final tem recompensas significativamente piores
+- Limpe os inimigos em grupos organizados — AoE descuidado próximo a fungos (Tier 4+) pode causar mortes
+- O corredor leste tem o menor número de inimigos — use como rota de recuo se precisar recuperar HP

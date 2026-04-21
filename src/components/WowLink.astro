@@ -1,0 +1,43 @@
+---
+/**
+ * WowLink — gera um link com tooltip automático do Wowhead.
+ *
+ * Uso em MDX:
+ *   import WowLink from '@/components/WowLink.astro';
+ *
+ *   <WowLink type="spell" id={59752}>Every Man for Himself</WowLink>
+ *   <WowLink type="item"  id={12345} />          ← usa renameLinks (nome automático)
+ *   <WowLink type="npc"   id={90001}>Thrall</WowLink>
+ *
+ * Tipos suportados:
+ *   spell | item | npc | quest | achievement | class | talent | currency
+ *
+ * Expansion prefix (opcional):
+ *   '' (live/atual) | 'ptr' | 'beta' | 'classic' | 'wotlk' | 'cata' | 'the-war-within'
+ */
+
+interface Props {
+  /** Tipo de objeto Wowhead */
+  type?: 'spell' | 'item' | 'npc' | 'quest' | 'achievement' | 'class' | 'talent' | 'currency';
+  /** ID numérico no Wowhead */
+  id: number | string;
+  /**
+   * Prefixo de expansão — omita para versão live atual.
+   * Exemplos: 'the-war-within', 'classic', 'wotlk', 'ptr', 'beta'
+   */
+  version?: string;
+  /** Classe CSS extra no <a> */
+  class?: string;
+}
+
+const {
+  type = 'spell',
+  id,
+  version = '',
+  class: extraClass = '',
+} = Astro.props;
+
+const base = version ? `https://www.wowhead.com/${version}/${type}=${id}` : `https://www.wowhead.com/${type}=${id}`;
+---
+
+<a href={base} class={extraClass || undefined}><slot /></a>

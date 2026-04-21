@@ -1,0 +1,161 @@
+---
+title: Espiral do Vazio
+description: Guia da dungeon Espiral do Vazio — uma estrutura em espiral que desce para o coração da corrupção de Void em Quel'Thalas.
+icon: achievement_challengemode_gold
+category: pve
+difficulty: intermediario
+order: 16
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+A Espiral do Vazio é a dungeon mais longa e mais desafiadora da Season 1. Uma estrutura de pedra arcana de origem desconhecida emergiu do chão em Quel'Thalas — espiral gigante que desce por quilômetros até um núcleo de energia Void pura. Arqueólogos élficos acreditam que a estrutura existia antes da fundação de Quel'Thalas, possivelmente construída pelos Titãs ou por alguma civilização anterior. Agora, a Void a habita e a usa como âncora para sua invasão.
+
+## Visão geral
+
+| | |
+|---|---|
+| **Localização** | Centro de Quel'Thalas, estrutura subterrânea |
+| **Bosses** | 4 |
+| **Tempo limite (M+)** | 40 minutos |
+| **Trash mínimo** | 100% |
+| **Dificuldades** | Normal, Heroico, Mítico, Mítico+ |
+
+<Callout type="lore" title="A origem da Espiral">
+Textos arcanos encontrados nas paredes da Espiral sugerem que ela foi construída como uma "antena" — uma estrutura para transmitir energia entre planos. Os Elfos do Sangue tentaram desativá-la sem sucesso. Agora, ela transmite energia Void em vez de arcana.
+</Callout>
+
+## Trash importante
+
+**Guardiões da Pedra Arcana** — Construções de pedra com magia arcana corrompida. Usam *Fissura Arcana* (linha de dano de arcano+Void no chão). Salte sobre as fissuras.
+
+**Drones de Void** — Pequenas esferas de energia Void que explodem ao chegar perto de jogadores. Use AoE para destruí-las à distância.
+
+**Sacerdotes Corrompidos** — Elfos do Sangue que foram corrompidos durante tentativas de desativar a Espiral. Usam *Ritual de Void* (canal que buffa todos os inimigos próximos). Interrompa ou mate primeiro.
+
+<Callout type="warning" title="Rotação da Espiral">
+A dungeon literalmente gira conforme o grupo desce. Após cada boss, a estrutura rotaciona ligeiramente, alterando o layout dos corredores. Fique atento ao minimapa — um par de saídas que estava à esquerda pode estar agora à direita.
+</Callout>
+
+## Boss 1 — Custódio da Primeira Espiral
+
+*O guardião mais antigo. A rocha mais velha. A corrupção mais profunda.*
+
+O Custódio é um golem colossal de pedra arcana que guarda a entrada da Espiral. Sua magia arcana, antes protetora, foi infectada pela Void — e agora seus cristais emitem energia sombria em vez de luz arcana.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Fragmento de Pedra** | Lança pedaços de pedra em 3 jogadores aleatórios causando dano moderado e criando poças de detritos. |
+| **Pulso Arcano-Void** | Pulsa dano de arcano+Void em todos os jogadores a cada 8 segundos. Dano aumenta com cada pulso (reinicia quando o Custódio usa *Recarregar*). |
+| **Recarregar** | A cada 45 segundos, o Custódio para de atacar por 4 segundos para recarregar seus cristais — o dano do *Pulso* retorna ao nível inicial. DPS burst durante essa janela. |
+| **Esmagamento** | Salta em cima de um jogador aleatório (não-tank). Causa dano em área no local de aterrissagem — saia da marca no chão. |
+| **Barreira de Pedra** | Ao atingir 50% de vida, cria um escudo que absorve 30% do dano por 20 segundos. Continue atacando — o escudo tem HP limitado. |
+
+### Estratégia
+
+A mecânica central é gerenciar o ciclo do *Pulso Arcano-Void*. O dano aumenta com cada pulso mas reseta quando o Custódio *Recarregar*. Na prática: o grupo sofre dano crescente mas tem um alívio a cada 45 segundos. Use CDs de grupo quando o Pulso estiver em 5+ stacks.
+
+<Callout type="tip" title="Janela de burst">
+Quando o Custódio entra em *Recarregar*, use todos os seus CDs ofensivos — esses 4 segundos são sua maior janela de dano e podem fazer a diferença para não atingir o enrage.
+</Callout>
+
+## Boss 2 — Núcleo de Void
+
+*Não é um ser. É um estado. A ausência de tudo.*
+
+O Núcleo de Void é uma entidade pura — sem forma física definida, apenas uma concentração massiva de energia Void que ganhou consciência através da Espiral. A mecânica central é absorção e liberação de energia.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Absorção de Energia** | Drena energia de todos os jogadores a cada 5 segundos (reduz recursos: mana, energia, fúria). Se drenar 100 de energia de um jogador, ele fica incapacitado por 4 segundos. |
+| **Pulsar de Massa** | A cada 30 segundos, libera toda a energia absorvida como dano em área. Dano proporcional à energia absorvida. |
+| **Singularidade** | Cria um ponto de singularidade que atrai todos os jogadores para ele. Resista usando movement abilities ou correndo contra a atração. |
+| **Fragmento de Vazio** | Cria 4 fragmentos menores que circulam o Núcleo. Fragmentos causam dano ao serem tocados. O grupo deve navegar entre eles. |
+| **Colapso** | Ao atingir 30%, todos os fragmentos se recolhem e o Núcleo faz uma explosão única massiva — use CDs de grupo. |
+
+### Estratégia
+
+*Absorção de Energia* é a mecânica que define esta luta. Specs que dependem muito de recursos (Mana para healers, Energia para Ladinos) precisam gerenciar isso ativamente. A solução para não ser incapacitado é usar recursos continuamente para não deixar a barra enchê-los do lado da Void.
+
+**Healers:** Nunca fique sem usar habilidades — o risco de ser incapacitado no momento em que o tank precisa de um heal é alto demais.
+
+## Boss 3 — Conselho dos Espirais
+
+*Dois guardiões. Uma missão. Zero piedade.*
+
+Um boss de conselho com dois mini-bosses simultâneos que devem ser gerenciados com cuidado.
+
+- **Espiral da Luz** — Um guardião ágil que usa ataques físicos rápidos e habilidades de dash.
+- **Espiral das Trevas** — Um conjurador lento com alta vida que usa magia de Void poderosa.
+
+### Mecânica central — Sincronização de mortes
+
+Assim como bosses de conselho clássicos, ambos devem morrer dentro de 10 segundos um do outro. Se um morrer antes, o sobrevivente ganha *Fúria do Último* (+100% dano, invulnerabilidade por 20 segundos).
+
+### Habilidades notáveis
+
+| Habilidade | Quem | Descrição |
+|---|---|---|
+| **Traço Relâmpago** | Espiral da Luz | Dash rápido para posição aleatória, causando dano em linha. |
+| **Invocar Espirais** | Ambos | Conjuram tornados de energia que percorrem a arena lentamente. Desvie. |
+| **Empoderamento Mútuo** | Ambos | Se ficarem a menos de 8 metros, se empoderam mutuamente (+50% dano). Mantenha-os separados. |
+| **Onda de Void** | Espiral das Trevas | Projétil lento que causa dano massivo — interrompa ou esquive. |
+
+### Estratégia
+
+Separe fisicamente os dois bosses com dois tanks ou com kite. O DPS deve ser distribuído para que ambos cheguem a 0% ao mesmo tempo. Interrompa as *Ondas de Void* da Espiral das Trevas enquanto gerencia os dashes imprevisíveis da Espiral da Luz.
+
+## Boss 4 — Grande Espiral
+
+*A Espiral não é apenas uma estrutura. Ela é um ser que existia antes de Quel'Thalas. E ela quer seu território de volta.*
+
+O boss final da dungeon mais longa da Season 1. A Grande Espiral é a consciência da estrutura em si — uma entidade antiga e furiosa que usa toda a arena como parte de sua mecânica de luta. A arena rotaciona durante toda a luta.
+
+### Mecânica central — Rotação da arena
+
+A arena da Grande Espiral é circular e rotaciona continuamente no sentido horário durante toda a luta. A velocidade de rotação aumenta conforme o boss vai perdendo vida. Mecânicas que deixam marcas no chão (poças, fogo) ficam fixas no mundo mas o grupo se move com a rotação.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Pulso Espiral** | A cada 15 segundos, uma onda de energia espiral percorre a arena do centro para fora (e fora para o centro alternando). Pule sobre a onda ou posicione-se para não ser atingido. |
+| **Marca da Espiral** | Aplica um debuff em 3 jogadores — após 6 segundos, cria uma poça de energia espiral no local onde o jogador estiver. Afaste-se do grupo antes de expirar. |
+| **Núcleo Exposto** | A cada 60 segundos, o core central da Grande Espiral fica visível por 8 segundos — use todos os CDs ofensivos nessa janela (100% de dano adicional no núcleo). |
+| **Colapso Espiral** | Ao atingir 40%, a velocidade de rotação dobra e *Pulso Espiral* se torna uma onda dupla. |
+| **Singularidade Final** | Ao atingir 15%, a arena para de rotacionar e a Grande Espiral drena energia de todos (similar ao Boss 2). DPS burst máximo para terminar antes de morrer. |
+
+### Estratégia por função
+
+**Tanks:** A rotação da arena significa que sua posição relativa ao boss muda constantemente. Foque em manter a posição relativa ao boss (não à arena). Use o minimapa para orientação.
+
+**DPS:** As janelas de *Núcleo Exposto* são suas maiores oportunidades de dano. Reserve CDs ofensivos (Poções, Trinkets, Cooldowns de classe) para essas janelas.
+
+**Healers:** As poças de *Marca da Espiral* acumulam na arena com a rotação. Preveja onde o grupo estará após a rotação para não andar para cima de poças antigas.
+
+<Callout type="warning" title="Colapso Espiral em 40%">
+Quando a rotação dobra de velocidade, grupos não familiarizados com a mecânica entram em pânico. Mantenha a calma — a regra é a mesma, apenas mais rápida. Um bom RL pode ajudar contando o timing das ondas pelo voice.
+</Callout>
+
+<Callout type="tip" title="Loot notável">
+A Grande Espiral dropa o **Fragmento do Núcleo Espiral** (trinket DPS com proc de rotação de energia massiva) e a **Vestimenta da Espiral Eterna** (conjunto de transmog completo com efeito de espiral girando em torno do personagem).
+</Callout>
+
+## Composição ideal
+
+| Slot | Recomendação | Motivo |
+|---|---|---|
+| Tank | Monge Cervejeiro | Mobilidade excepcional para a rotação de arena + fort. de keg |
+| Healer | Xamã Restauração | Spirit Link para Colapso Espiral + Riptide para mobilidade |
+| DPS 1-3 | Mobilidade alta | A rotação de arena e os pulsos exigem movimento constante |
+
+## Dicas de timer
+
+- **Dungeon mais longa**: Com 4 bosses e muito trash, o timer de 40 minutos é apertado
+- **Melhor skip**: Drones de Void podem ser contornados com Invisibilidade
+- **Gargalo de tempo**: Boss 4 (Grande Espiral) — grupos com pouco DPS podem não terminar dentro do timer
+- **Tempo ideal para keys altas**: Boss 1 em 8 min, Boss 2 em 18 min, Boss 3 em 27 min, Boss 4 em 37 min

@@ -1,0 +1,133 @@
+---
+title: Câmaras Sombrias
+description: Imersão nas câmaras secretas sob Silvermoon — laboratórios arcanos corrompidos pela influência da Void.
+icon: inv_misc_dungeon_key_01
+category: pve
+difficulty: intermediario
+order: 34
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+As Câmaras Sombrias são a imersão mais complexa da Season 1 — com mecânicas de puzzle ambiental únicas que não existem nas outras imersões. Localizadas sob Silvermoon City, estas câmaras eram laboratórios secretos onde os magos mais ousados de Quel'Thalas conduziam experimentos arcanos proibidos. Quando a Void chegou, os experimentos — e seus criadores — foram corrompidos. Agora, as câmaras são uma colmeia de horror científico.
+
+## Como chegar
+
+A entrada das Câmaras está em **[62, 65]** do mapa de Quel'Thalas, em uma parte menos frequentada do subsolo de Silvermoon. Acesse através de uma escotilha de metal decorada com runas arcanas — o ícone de Imersão brilha sutilmente na escotilha.
+
+<Callout type="lore" title="Os magos proibidos">
+Os registros históricos de Quel'Thalas raramente mencionam essas câmaras — um sinal de que os experimentos conduzidos aqui eram considerados tabu mesmo pelos padrões élficos. Fragmentos de texto recuperados dentro da imersão sugerem que os magos tentavam criar um "espelho da realidade" — uma dimensão artificial para testar magias destrutivas sem afetar o mundo real. Inadvertidamente, criaram uma porta para a Void.
+</Callout>
+
+## Estrutura e mecânica de puzzle
+
+As Câmaras Sombrias têm um layout de quatro câmaras interligadas:
+
+- **Câmara de Entrada** — Área inicial, inimigos básicos
+- **Laboratório Arcano** — Câmara com as máquinas do puzzle
+- **Câmara de Contenção** — Onde experimentos estão aprisionados
+- **Câmara do Diretor** — Boss final
+
+### A mecânica de puzzle — Máquinas Arcanas
+
+O diferencial desta imersão é o puzzle ambiental no **Laboratório Arcano**. Cinco máquinas arcanas (numeradas 1-5) devem ser ativadas na ordem correta para abrir o caminho para a Câmara de Contenção. A ordem incorreta:
+- Causa uma explosão de energia arcana que dá dano em área em todos os jogadores
+- Reseta o puzzle (as máquinas ficam inativas por 30 segundos)
+
+**Como descobrir a ordem:**
+A ordem correta está codificada em notas de pesquisa espalhadas pelas câmaras. Procure por:
+1. **Nota do Experimento Inicial** — na entrada do Laboratório (diz qual máquina ativar primeiro)
+2. **Diário do Técnico** — na Câmara de Entrada (diz qual ativar segundo e terceiro)
+3. **Sequência Final** — num quadro-negro danificado no fundo do Laboratório (quarto e quinto)
+
+<Callout type="tip" title="A ordem padrão">
+Em Tiers 1-3, a ordem é sempre fixa: **3 → 1 → 4 → 2 → 5**. Memorize essa sequência para os primeiros runs. Em Tiers 4+, a ordem muda aleatoriamente a cada entrada — leia as notas.
+</Callout>
+
+## Objetivos e Chaves do Cofre
+
+| Objetivo | Chaves | Localização |
+|---|---|---|
+| **Resolver o puzzle das máquinas arcanas** | 1 chave | Laboratório Arcano |
+| **Libertar o Experimento Aprisionado** | 1 chave | Câmara de Contenção |
+| **Coletar os 4 Fragmentos de Pesquisa** | 1 chave | Espalhados nas 4 câmaras |
+
+<Callout type="info" title="O Experimento Aprisionado">
+O segundo objetivo liberta uma criatura que estava sendo usada como cobaio pelos magos — um elemental de arcano parcialmente corrompido pela Void. Após ser libertado, ele se junta ao grupo como aliado temporário por 2 minutos, causando dano adicional nos inimigos. É especialmente útil se ativado antes da luta contra o boss.
+</Callout>
+
+## Boss final — Diretor Aethos Menores
+
+O guardião das Câmaras é um clone imperfeito do arquiteto dos experimentos — o "Diretor Aethos Menores", um construto semivivo criado como backup para continuar os experimentos caso o diretor original fosse incapacitado. Agora corrompido pela Void, ele representa uma versão distorcida da ciência arcana.
+
+### Habilidades do Diretor
+
+| Habilidade | Descrição |
+|---|---|
+| **Descarga de Experimento** | Aplica um debuff aleatório de experimento a um jogador. Há 3 tipos (veja abaixo). |
+| **Ativar Máquina** | O boss ativa uma das 5 máquinas do laboratório (se o puzzle foi resolvido, apenas máquinas "já usadas" — sem efeito; se não foi, pode causar explosão aleatória). |
+| **Projeção Arcana** | Lança um projétil que se move lentamente e causa dano massivo ao atingir. Desvie ou destrua o projétil (tem 10k de HP). |
+| **Colapso Experimental** | Causa dano em área moderado em todos os jogadores. Em Tiers altos, muito mais perigoso. |
+
+### Os 3 tipos de debuff de Experimento
+
+| Tipo | Efeito | Duração |
+|---|---|---|
+| **Experimento Alfa** | Aumenta o dano do jogador em 25% mas também o dano recebido em 25% | 12 segundos |
+| **Experimento Beta** | Silencia o jogador (não pode usar habilidades que requerem cast) mas aumenta o movimento em 30% | 8 segundos |
+| **Experimento Gama** | Cura o jogador em 5% por segundo mas atrai inimigos próximos para ele | 10 segundos |
+
+<Callout type="tip" title="Usando os debuffs a seu favor">
+*Experimento Alfa* pode ser aproveitado para burst de dano — use seus maiores CDs enquanto estiver com o debuff e afaste-se dos aliados para mitigar o dano recebido. *Experimento Gama* em Brann (se ele for afetado) pode ser problemático — mantenha Brann longe de grupos de inimigos quando isso acontecer.
+</Callout>
+
+## Variações por Tier
+
+### Variação Experimental (Tier 1-3)
+
+As câmaras em operação "normal" — experimentos falhados como inimigos, puzzles diretos.
+
+- **Inimigos**: Elementais de Arcano Corrompidos, Construtos Falhados, Guardiões Automatizados
+- **Puzzle**: Ordem fixa (3 → 1 → 4 → 2 → 5) — sem necessidade de leitura
+- **Dificuldade para solo**: Moderada — os construtos falhados têm comportamentos imprevisíveis
+
+### Variação Instável (Tier 4-6)
+
+As máquinas arcanas estão desestabilizadas — elas explodem espontaneamente em intervalos aleatórios.
+
+- **Modificador especial**: *Instabilidade Arcana* — a cada 60 segundos, uma máquina aleatória explode causando dano em área de 8 metros ao redor dela. Fique atento às máquinas que começam a tremer.
+- **Puzzle**: Ordem aleatória (leia as notas) + as explosões das máquinas podem interromper a sequência
+- **Inimigos**: Versões mais resistentes + Elementais de Plasma (novos inimigos que detonam ao morrer)
+- **Dificuldade para solo**: Difícil — as explosões aleatórias exigem atenção constante ao ambiente
+
+<Callout type="warning" title="Explosões no meio do puzzle">
+Se uma máquina explodir enquanto você está tentando ativar outra, o puzzle reseta. Planeje a sequência de forma a ter maior distância entre as máquinas — assim, se uma explodir, não reinicia sua corrida.
+</Callout>
+
+### Variação Colapso (Tier 7-8)
+
+A câmara está colapsando estruturalmente — o tempo está correndo.
+
+- **Modificador especial**: *Colapso Estrutural* — a cada 2 minutos, uma seção da câmara fica permanentemente inacessível (o teto desaba). Começando pela Câmara de Entrada, avançando para o Laboratório, depois a Câmara de Contenção. O grupo tem aproximadamente 8 minutos antes que apenas a Câmara do Diretor reste.
+- **Implicação**: Você deve completar os objetivos das câmaras antes que elas entrem em colapso. Não há como voltar para uma câmara colapsada.
+- **Inimigos**: Mais numerosos e com dano aumentado — a Void está tentando impedir que você complete a imersão
+- **Dificuldade para solo**: Muito difícil — exige planejamento eficiente de rota e combate rápido
+
+<Callout type="tip" title="Rota eficiente no Colapso">
+Na Variação Colapso, a ordem ideal de objetivos é: 1) Coletar fragmentos na Câmara de Entrada enquanto limpa os inimigos; 2) Resolver o puzzle imediatamente ao entrar no Laboratório; 3) Libertar o Experimento na Câmara de Contenção; 4) Coletar os fragmentos restantes enquanto avança para o boss.
+</Callout>
+
+## Dicas para solo
+
+- **Tier 1-4**: Brann como Dano — a complexidade do puzzle compensa a falta de DPS adicional
+- **Tier 5-6**: Brann como Curador para as explosões da Variação Instável
+- **Tier 7-8**: Brann como Curador obrigatório — o Colapso Estrutural e os inimigos fortes exigem suporte constante
+
+**Dicas gerais:**
+- Esta é a única imersão onde ler o ambiente (as notas de pesquisa) é parte obrigatória do gameplay em Tiers altos — não as ignore
+- O Experimento Aprisionado (segundo objetivo) é o mais valioso — o aliado temporário que você liberta causa dano significativo no boss
+- Em Colapso, se você perceber que uma câmara vai entrar em colapso antes de completar seus objetivos, avalie se vale continuar lá ou avançar e compensar com outros objetivos
+
+<Callout type="info" title="Imersão favorita dos veteranos">
+As Câmaras Sombrias são consistentemente citadas pelos jogadores como a imersão mais satisfatória da Season 1 — a mecânica de puzzle, os debuffs estratégicos do boss e as variações radicalmente diferentes fazem cada corrida parecer fresca. Mesmo jogadores de alto nível retornam a essa imersão regularmente.
+</Callout>

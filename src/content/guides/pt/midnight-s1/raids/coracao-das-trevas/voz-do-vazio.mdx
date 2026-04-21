@@ -1,0 +1,111 @@
+---
+title: Voz do Vazio
+description: Boss 4 de O Coração das Trevas — uma entidade Void de imenso poder que sussurra nos pensamentos dos jogadores.
+icon: achievement_boss_archaedas
+category: pve
+difficulty: intermediario
+order: 25
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+A Voz do Vazio não tem forma. Não tem corpo. Ela existe como pura informação — um padrão de corrupção que se infiltra na mente de todo ser consciente que se aproxima do Coração das Trevas. Enquanto os três primeiros bosses testaram o corpo do grupo, a Voz do Vazio testa a mente.
+
+## Lore
+
+A Voz do Vazio é a presença que coordenou a invasão de Quel'Thalas por séculos. Não um general — uma estrategista. Ela trabalhou através de Aethos, o Arquivista; através do Arauto; através do Conselho das Trevas. Agora, exposta no coração do nexo, ela descarta os proxies e confronta os aventureiros diretamente — não com força bruta, mas com a arma mais poderosa da Void: a dúvida.
+
+*"Você tem certeza de que está lutando pelo lado certo? Eu conheço seus medos. Eu conheço seus arrependimentos. E eu conheço... a sua fraqueza."*
+
+<Callout type="lore" title="Os sussurros pessoais">
+A Voz do Vazio usa diálogos personalizados para cada classe e spec durante a luta — referenciando eventos da história de WoW para criar momento de dúvida. Um Cavaleiro da Morte ouvirá referências à sua morte e ressurreição. Um Elfo do Sangue ouvirá sobre Kael'thas. São detalhes de narrativa extraordinários que recompensam jogadores veteranos.
+</Callout>
+
+## Overview da luta
+
+A Voz do Vazio é uma luta de **mecânica mental** — o desafio não é apenas sobreviver ao dano físico, mas gerenciar debuffs que alteram o comportamento dos jogadores e uma fase especial onde os papéis se invertem.
+
+A luta tem duas fases e uma fase de transição especial.
+
+## Fase 1 — Os Sussurros (100%–55%)
+
+A Voz do Vazio permanece invisível durante a maior parte desta fase — apenas os efeitos de seus Sussurros são visíveis.
+
+### Habilidades da Fase 1
+
+| Habilidade | Descrição |
+|---|---|
+| **Sussurro da Dúvida** | Aplica debuff em 3 jogadores aleatórios por 12 segundos. Efeito: cada habilidade usada tem 25% de chance de acertar um aliado em vez do inimigo. |
+| **Sussurro do Medo** | Aplica debuff em 2 jogadores por 8 segundos. Efeito: o jogador é forçado a se mover em direção aleatória (perde controle de movimento). |
+| **Sussurro da Raiva** | Aplica debuff em 1 jogador por 10 segundos. Efeito: o jogador causa 100% mais dano mas também 50% de dano a aliados próximos. Afaste-se do grupo. |
+| **Voz Manifestada** | A Voz materializa brevemente por 8 segundos, tornando-se atacável. Durante esse tempo, o grupo deve focar toda a pressão de DPS. |
+| **Eco da Void** | Copia o debuff de *Sussurro da Dúvida* de um jogador e aplica em um segundo jogador. |
+| **Ruptura Mental** | A cada 60 segundos, causa dano moderado em todos os jogadores e aplica *Exaustão Mental* (reduz Haste em 15% por 15 segundos). |
+
+## Fase de Transição — A Inversão (55%–45%)
+
+Em 55%, toda a raid é puxada para o **Plano da Void** — uma dimensão alternativa onde as regras do jogo são temporariamente invertidas.
+
+### Mecânicas da Inversão
+
+Durante os 10% de transição (55% a 45% de HP do boss), o grupo está no Plano da Void:
+
+- A Voz do Vazio se torna **controlável pelo grupo** — um jogador designado (geralmente o RL) assume o controle e deve usar as habilidades do boss para causar dano ao **Nexo do Vazio** (o verdadeiro corpo da entidade).
+- Os demais jogadores se tornam "escudos" — precisam se posicionar estrategicamente para proteger o jogador que controla a Voz.
+- O Nexo do Vazio lança *Projéteis de Sombra* nos escudos — absorva o dano usando CDs defensivos.
+- Se o Nexo não for danificado em 25% durante os 30 segundos da transição, a Voz retorna com 60% de vida (em vez de 45%).
+
+<Callout type="tip" title="Quem controla a Voz?">
+O RL ou um DPS experiente deve ser o controlador durante a Inversão. Pratiquem as habilidades disponíveis antes do pull — a Voz tem 3 habilidades para usar, e a mais eficiente é o *Pulsar de Void* (AoE que causa mais dano ao Nexo).
+</Callout>
+
+## Fase 2 — A Manifestação (45%–0%)
+
+A Voz do Vazio retorna ao mundo físico em sua forma manifesta — uma entidade de energia pura com mecânicas combinadas.
+
+### Habilidades da Fase 2
+
+| Habilidade | Descrição |
+|---|---|
+| **Forma Manifesta** | A Voz assume uma forma física visível — agora é permanentemente atacável. |
+| **Sussurros Simultâneos** | Aplica *todos* os três tipos de Sussurros ao mesmo tempo em jogadores diferentes. |
+| **Fragmentação da Mente** | Cria 3 cópias da Voz com 20% da vida original. Devem ser destruídas em 15 segundos antes de se fundirem com a original e a curando. |
+| **Grito do Vazio** | Dano massivo em área em toda a raid — use CD de grupo. Ocorre a cada 45 segundos. |
+| **Dreno de Essência** | Canal de 4 segundos que drena a vida de um jogador aleatório. Interrompa ou o jogador morre. |
+| **Colapso Final** | Ao atingir 10%, a Voz desespera — *Grito do Vazio* a cada 15 segundos. DPS máximo. |
+
+## Estratégia por função
+
+### Tanks
+
+- Na Fase 1, mantenha a *Voz Manifestada* (janelas de 8 segundos) como foco do grupo. Posicione para que todos os DPS alcancem facilmente.
+- Na Fase 2, posicione a Voz no centro da sala — as *cópias* de *Fragmentação da Mente* surgem nas bordas.
+- Durante a Inversão, ajude a proteger o jogador que controla o boss posicionando-se entre ele e o Nexo.
+
+### Healers
+
+- *Sussurro do Medo* pode enviar jogadores para dentro de mecânicas de área. Monitore quem está com o debuff.
+- *Sussurro da Raiva* cria um jogador "tóxico" temporário — avise imediatamente via voice quando alguém receber.
+- Prepare CDs de grupo para *Grito do Vazio* (a cada 45 segundos na Fase 2, a cada 15 em Colapso Final).
+- *Dreno de Essência* deve ser interrompido ou healado massivamente — sem interrupt, é uma morte certa.
+
+### DPS
+
+- Maximize o DPS nas janelas de *Voz Manifestada* na Fase 1.
+- Durante a Inversão, a pessoa controlando o boss deve usar as habilidades na sequência mais eficiente.
+- Na Fase 2, as *cópias* de *Fragmentação da Mente* são prioridade máxima. Designem 3 DPS para cada cópia.
+- Use Heroism/Bloodlust no início da Fase 2 para maximizar o DPS antes que *Colapso Final* comece.
+
+<Callout type="warning" title="Sussurro da Raiva + grupo">
+Se um jogador com *Sussurro da Raiva* ficar no meio do grupo, ele causará 50% do seu dano (que é dobrado) em todos os aliados próximos. É um dos maiores riscos de limpeza de grupo desta raid. Ao receber o debuff, mova-se **imediatamente** para longe de todos.
+</Callout>
+
+## Loot notável
+
+| Item | Tipo | Classe |
+|---|---|---|
+| **Orbe da Voz Proibida** | Trinket healer | Sacerdote, Druida, Paladino, Xamã, Monge, Evocador |
+| **Elmo dos Sussurros Eternos** | Capacete (caster) | Mago, Feiticeiro, Bruxo |
+| **Manto da Mente Fraturada** | Capa | Todas |
+| **Faixa de Couro Sombrio** | Cinto (agilidade) | Ladino, Monge, Caçador, Druida |
+| **Cetro da Voz Sussurrante** | Cajado (healer) | Sacerdote, Druida |

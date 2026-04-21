@@ -72,6 +72,17 @@ const ogImageURL = ogImage ?? `${SITE}/og-default.png`;
 
     <!-- JSON-LD -->
     {jsonLd && <script type="application/ld+json" set:html={jsonLd} />}
+
+    <!-- Wowhead Tooltips — https://wow.zamimg.com/widgets/power/demo.html -->
+    <script is:inline>
+      window.whTooltips = {
+        colorLinks:   true,   // colore links pela raridade do item
+        iconizeLinks: true,   // ícone do ícone WoW antes do link
+        renameLinks:  false,  // mantém o texto original dos links
+        iconSize:     'small',
+      };
+    </script>
+    <script is:inline src="https://wow.zamimg.com/widgets/power.js" async></script>
   </head>
   <body>
     <Header />

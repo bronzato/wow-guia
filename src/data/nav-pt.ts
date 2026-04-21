@@ -106,19 +106,110 @@ export const navPt: NavGroup[] = [
     icon: 'classicon_warrior',
     items: [
       { label: 'Visão Geral', href: g('classes') },
-      { label: 'Guerreiro', href: g('classes/guerreiro'), icon: 'classicon_warrior' },
-      { label: 'Paladino', href: g('classes/paladino'), icon: 'classicon_paladin' },
-      { label: 'Caçador', href: g('classes/cacador'), icon: 'classicon_hunter' },
-      { label: 'Ladino', href: g('classes/ladino'), icon: 'classicon_rogue' },
-      { label: 'Sacerdote', href: g('classes/sacerdote'), icon: 'classicon_priest' },
-      { label: 'Cavaleiro da Morte', href: g('classes/cavaleiro-da-morte'), icon: 'classicon_deathknight' },
-      { label: 'Xamã', href: g('classes/xama'), icon: 'classicon_shaman' },
-      { label: 'Mago', href: g('classes/mago'), icon: 'classicon_mage' },
-      { label: 'Bruxo', href: g('classes/bruxo'), icon: 'classicon_warlock' },
-      { label: 'Monge', href: g('classes/monge'), icon: 'classicon_monk' },
-      { label: 'Druida', href: g('classes/druida'), icon: 'classicon_druid' },
-      { label: 'Caçador de Demônios', href: g('classes/cacador-de-demonios'), icon: 'classicon_demonhunter' },
-      { label: 'Evocador', href: g('classes/evocador'), icon: 'classicon_evoker' },
+      {
+        label: 'Guerreiro', href: g('classes/guerreiro'), icon: 'classicon_warrior',
+        items: [
+          { label: 'Armas', href: g('classes/guerreiro/armas') },
+          { label: 'Fúria', href: g('classes/guerreiro/furia') },
+          { label: 'Proteção', href: g('classes/guerreiro/protecao') },
+        ]
+      },
+      {
+        label: 'Paladino', href: g('classes/paladino'), icon: 'classicon_paladin',
+        items: [
+          { label: 'Sagrado', href: g('classes/paladino/sagrado') },
+          { label: 'Proteção', href: g('classes/paladino/protecao') },
+          { label: 'Retribuição', href: g('classes/paladino/retribuicao') },
+        ]
+      },
+      {
+        label: 'Caçador', href: g('classes/cacador'), icon: 'classicon_hunter',
+        items: [
+          { label: 'Domador', href: g('classes/cacador/domador') },
+          { label: 'Mira', href: g('classes/cacador/mira') },
+          { label: 'Sobrevivência', href: g('classes/cacador/sobrevivencia') },
+        ]
+      },
+      {
+        label: 'Ladino', href: g('classes/ladino'), icon: 'classicon_rogue',
+        items: [
+          { label: 'Assassinato', href: g('classes/ladino/assassinato') },
+          { label: 'Fora-da-Lei', href: g('classes/ladino/fora-da-lei') },
+          { label: 'Subterfúgio', href: g('classes/ladino/subterfugio') },
+        ]
+      },
+      {
+        label: 'Sacerdote', href: g('classes/sacerdote'), icon: 'classicon_priest',
+        items: [
+          { label: 'Disciplina', href: g('classes/sacerdote/disciplina') },
+          { label: 'Sagrado', href: g('classes/sacerdote/sagrado') },
+          { label: 'Sombra', href: g('classes/sacerdote/sombra') },
+        ]
+      },
+      {
+        label: 'Cavaleiro da Morte', href: g('classes/cavaleiro-da-morte'), icon: 'classicon_deathknight',
+        items: [
+          { label: 'Sangue', href: g('classes/cavaleiro-da-morte/sangue') },
+          { label: 'Gelo', href: g('classes/cavaleiro-da-morte/gelo') },
+          { label: 'Profano', href: g('classes/cavaleiro-da-morte/profano') },
+        ]
+      },
+      {
+        label: 'Xamã', href: g('classes/xama'), icon: 'classicon_shaman',
+        items: [
+          { label: 'Elemental', href: g('classes/xama/elemental') },
+          { label: 'Aprimoramento', href: g('classes/xama/aprimoramento') },
+          { label: 'Restauração', href: g('classes/xama/restauracao') },
+        ]
+      },
+      {
+        label: 'Mago', href: g('classes/mago'), icon: 'classicon_mage',
+        items: [
+          { label: 'Arcano', href: g('classes/mago/arcano') },
+          { label: 'Fogo', href: g('classes/mago/fogo') },
+          { label: 'Gelo', href: g('classes/mago/gelo') },
+        ]
+      },
+      {
+        label: 'Bruxo', href: g('classes/bruxo'), icon: 'classicon_warlock',
+        items: [
+          { label: 'Aflição', href: g('classes/bruxo/aflicao') },
+          { label: 'Demonologia', href: g('classes/bruxo/demonologia') },
+          { label: 'Destruição', href: g('classes/bruxo/destruicao') },
+        ]
+      },
+      {
+        label: 'Monge', href: g('classes/monge'), icon: 'classicon_monk',
+        items: [
+          { label: 'Mestre da Cerveja', href: g('classes/monge/mestre-da-cerveja') },
+          { label: 'Tecelã de Névoa', href: g('classes/monge/tecela-de-nevoa') },
+          { label: 'Lutador do Vento', href: g('classes/monge/lutador-do-vento') },
+        ]
+      },
+      {
+        label: 'Druida', href: g('classes/druida'), icon: 'classicon_druid',
+        items: [
+          { label: 'Equilíbrio', href: g('classes/druida/equilibrio') },
+          { label: 'Feral', href: g('classes/druida/feral') },
+          { label: 'Guardião', href: g('classes/druida/guardiao') },
+          { label: 'Restauração', href: g('classes/druida/restauracao') },
+        ]
+      },
+      {
+        label: 'Caçador de Demônios', href: g('classes/cacador-de-demonios'), icon: 'classicon_demonhunter',
+        items: [
+          { label: 'Devastação', href: g('classes/cacador-de-demonios/devastacao') },
+          { label: 'Vingança', href: g('classes/cacador-de-demonios/vinganca') },
+        ]
+      },
+      {
+        label: 'Evocador', href: g('classes/evocador'), icon: 'classicon_evoker',
+        items: [
+          { label: 'Devastação', href: g('classes/evocador/devastacao') },
+          { label: 'Preservação', href: g('classes/evocador/preservacao') },
+          { label: 'Aumentação', href: g('classes/evocador/aumentacao') },
+        ]
+      },
     ],
   },
   {

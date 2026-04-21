@@ -1,0 +1,153 @@
+---
+title: Catacumbas de Quel'Thalas
+description: Guia completo da dungeon Catacumbas de Quel'Thalas — mecânicas de boss, trash importante, rotas e dicas para Míticas+.
+icon: achievement_challengemode_gold
+category: pve
+difficulty: intermediario
+order: 12
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+As Catacumbas de Quel'Thalas escondem séculos de história dos Elfos do Sangue nos túneis e câmaras sepulcrais sob a capital. Com a invasão da Void, os espíritos dos arquivistas, guerreiros e nobres enterrados nessas catacumbas foram corrompidos e ressuscitados como servos das trevas. O grupo deve penetrar nas profundezas, destruir os guardiões corrompidos e fechar o nexo de energia Void que alimenta a necromancia.
+
+## Visão geral
+
+| | |
+|---|---|
+| **Localização** | Sob Silvermoon City, Quel'Thalas |
+| **Bosses** | 3 |
+| **Tempo limite (M+)** | 33 minutos |
+| **Trash mínimo** | 100% |
+| **Dificuldades** | Normal, Heroico, Mítico, Mítico+ |
+
+<Callout type="lore" title="A história das Catacumbas">
+Por milênios, as catacumbas serviram como local de repouso eterno para os maiores heróis e sábios de Quel'Thalas. O Archvist Morvath passou cinco séculos catalogando e protegendo esses registros — até que a Void o corrompeu, transformando seu conhecimento em uma arma.
+</Callout>
+
+## Trash importante
+
+Antes de falar dos bosses, é essencial conhecer os packs de trash que podem surpreender grupos despreparados.
+
+**Espectros do Arquivo** — Casters que conjuram *Maldição do Esquecimento* (curse que silencia por 6 segundos). Sempre dispele ou interrompa.
+
+**Guardas Esqueletais** — Tanques de osso que usam *Investida Óssea* (knockback) para jogar jogadores em outros packs. Posicione o tank com as costas contra uma parede.
+
+**Sussurros da Void** — Inimigos invisíveis que só aparecem quando atacados. Causam *Toque das Trevas* (DoT de Void de alta prioridade). Use AoE para revelar e matar primeiro.
+
+<Callout type="warning" title="Skip recomendado">
+O segundo corredor após a primeira sala tem um patrol de 4 Espectros do Arquivo. Com Shroud of Concealment (Ladino) ou Invisibilidade de Mago, é possível pular esse pack e economizar ~90 segundos.
+</Callout>
+
+## Boss 1 — Archvist Morvath
+
+*"Esses registros... pertencem à eternidade. E a eternidade... pertence à Void."*
+
+O primeiro boss da dungeon é o guardião corrompido das catacumbas: um morto-vivo que foi em vida o maior arquivista de Quel'Thalas. Morvath usa o conhecimento acumulado em séculos de estudo como arma, convocando os espíritos dos registros que ele mesmo catalogou.
+
+### Habilidades
+
+| Habilidade | Tipo | Descrição |
+|---|---|---|
+| **Voz do Arquivo** | Cast interrompível | Canaliza um grito espectral causando dano em área a todos os jogadores. Interrompa imediatamente. |
+| **Invocar Espírito Registrador** | Add | Convoca 2 Espíritos que se movem lentamente em direção ao tank. Se chegarem, explodem causando dano massivo em área. |
+| **Maldição do Arquivista** | Debuff | Aplica uma maldição em 2 jogadores aleatórios que reduz o dano em 40%. Dispele com prioridade em DPS. |
+| **Fragmentos Espectrais** | Projétil | Lança três fragmentos de energia espectral em direções aleatórias. Desvie movendo-se. |
+| **Colapso do Acervo** | Ambiental | A cada 40 segundos, prateleiras de pergaminhos desabam em uma faixa do chão. Fique atento ao aviso visual. |
+
+### Estratégia por função
+
+**Tanks:** Mantenha Morvath longe das prateleiras — quando *Colapso do Acervo* ocorre, você precisará mover o boss. Esteja pronto para usar um CD defensivo quando vários Espíritos Registradores estiverem ativos ao mesmo tempo.
+
+**Healers:** Os *Fragmentos Espectrais* causam picos de dano imprevisíveis. Mantenha HoTs ativos em todos os membros. Quando *Maldição do Arquivista* estiver ativa em dois jogadores, priorize dispel — a perda de dano pode causar o boss chegar ao enrage.
+
+**DPS:** Interromper *Voz do Arquivo* é sua maior prioridade — distribua essa responsabilidade antes da luta. Ao mesmo tempo, mate os Espíritos Registradores antes que cheguem ao tank. *Maldição do Arquivista* em você? Avise o healer pelo chat de voz.
+
+<Callout type="tip" title="Enrage">
+Morvath entra em frenesi aos 4 minutos de luta, aumentando o dano em 200%. É improvável chegar aqui com um grupo competente, mas mantenha Heroism/Bloodlust em reserva para o caso de travamento de DPS.
+</Callout>
+
+## Boss 2 — Espíritos Vinculados
+
+*Os dois espíritos circulam um ao redor do outro em dança eterna — Luz e Trevas, inseparáveis até a morte.*
+
+Uma das mecânicas mais únicas da dungeon: dois espíritos que compartilham uma vida que não pode ser destruída enquanto o elo entre eles existir. Lyriel, o Espírito da Luz, e Vael, o Espírito do Vazio, devem ser enfrentados simultaneamente — mas de formas opostas.
+
+### Habilidades
+
+| Habilidade | Quem usa | Descrição |
+|---|---|---|
+| **Vínculo de Luz** | Lyriel | Aura que reduz o dano sofrido por Lyriel em 80%. Para remover: acumule 10 stacks de *Toque do Vazio* em Lyriel. |
+| **Vínculo das Trevas** | Vael | Aura que reduz o dano sofrido por Vael em 80%. Para remover: acumule 10 stacks de *Toque da Luz* em Vael. |
+| **Explosão de Luz** | Lyriel | Causa dano massivo em área. Só pode ser interrompida se *Vínculo de Luz* estiver inativo. |
+| **Abraço Sombrio** | Vael | Causa dano massivo em área. Só pode ser interrompida se *Vínculo das Trevas* estiver inativo. |
+| **Fusão de Almas** | Ambos | A cada 90 segundos, os dois espíritos se fundem por 8 segundos causando dano crescente em toda a sala. Use CDs de sobrevivência. |
+
+### Estratégia por função
+
+A mecânica central: **atacar Lyriel aplica stacks de "Toque da Luz" em Vael** (e vice-versa). Quando um dos espíritos acumula 10 stacks, o Vínculo oposto é removido, permitindo danificar aquele espírito normalmente.
+
+**Tanks:** Mantenha os dois bosses juntos mas não sobrepostos — o grupo precisa conseguir atacar um de cada vez com clareza. Troque de alvo conforme o RL (raidleader) indicar.
+
+**DPS:** O grupo deve focar todos no mesmo alvo para acumular stacks rapidamente. Ataque Lyriel para remover o Vínculo de Vael, depois ataque Vael normalmente. Alterne conforme os stacks resolvem. **Nunca use cleave/AoE aleatório** — stacks em ambos ao mesmo tempo são ineficientes.
+
+**Healers:** *Fusão de Almas* é a janela mais perigosa. Tenha um CD de grupo disponível (Velum, Spirit Link, Barrier) para sobreviver aos 8 segundos de fusão.
+
+<Callout type="warning" title="Erro comum">
+DPS que usam habilidades de cleave aleatório durante esse boss frequentemente acumulam stacks em ambos os espíritos ao mesmo tempo, criando uma janela onde nenhum pode ser danificado efetivamente. Comunique antes da luta quem faz o quê.
+</Callout>
+
+## Boss 3 — Exarca das Trevas Vael'thara
+
+*"Quel'Thalas caiu. O Vazio é a única verdade que permanece."*
+
+O boss final das Catacumbas é Vael'thara — uma antiga campeã dos Elfos do Sangue que foi capturada e completamente corrompida pela Void. Ela luta em duas fases distintas, cada uma mais perigosa que a anterior.
+
+### Habilidades — Fase 1 (Forma da Sombra, 100%–45%)
+
+| Habilidade | Descrição |
+|---|---|
+| **Lança das Sombras** | Ataque direcionado ao tank causando dano massivo. Troca de tanques (tank swap) a cada 3 stacks de *Armadura Rasgada*. |
+| **Marca da Void** | Aplica um debuff em 2 jogadores que explode após 6 segundos causando dano em área. Afaste-se do grupo. |
+| **Véu de Escuridão** | Escurece a tela de um jogador aleatório por 4 segundos. Esse jogador deve parar de se mover para não correr para cima de mecânicas. |
+| **Chamas das Trevas** | Risco de chão que aparece sob os pés de jogadores. Saia imediatamente. |
+
+### Habilidades — Fase 2 (Forma da Void, 45%–0%)
+
+Ao atingir 45%, Vael'thara se transforma em pura energia Void. A arena fica parcialmente submersa em névoa de Void e novas habilidades entram em jogo:
+
+| Habilidade | Descrição |
+|---|---|
+| **Raio de Void** | Laser que atravessa a sala em linha reta. Desvie movendo-se para os lados. |
+| **Explosão Sombria** | Dano massivo em área em todos os jogadores — use CDs de sobrevivência do grupo. |
+| **Fragmentação do Vazio** | Cria 3 fragmentos que perseguem jogadores aleatórios. Leve-os para longe do grupo e espere expirarem. |
+| **Retorno das Sombras** (todas as mecânicas da Fase 1) | Todas as habilidades da Fase 1 continuam ativas na Fase 2. |
+
+### Estratégia por função
+
+**Tanks:** Na Fase 1, estabeleça a troca de tank antes da luta. Na Fase 2, posicione Vael'thara no centro da arena para maximizar o espaço para desviar dos Raios de Void.
+
+**Healers:** A transição para a Fase 2 (exatamente em 45%) é acompanhada de uma *Explosão Sombria* automática. Tenha um CD de grupo pronto. Na Fase 2, o dano de raid aumenta significativamente — priorize manter todos acima de 60% de vida.
+
+**DPS:** Use Heroism/Bloodlust no pull ou na transição para a Fase 2, dependendo da composição do grupo. Na Fase 2, os *Fragmentos do Vazio* são sua responsabilidade — se um fragmento te perseguir, corra para longe do boss e do grupo.
+
+<Callout type="tip" title="Loot notável">
+Vael'thara tem chance de dropar a **Manto das Sombras Eternas** (capa de transmog exclusiva com efeito visual de Void) e o **Cristal de Quel'tharas Corrompido** (trinket com proc de dano de sombras). Ambos são muito cobiçados na Season 1.
+</Callout>
+
+## Composição ideal
+
+| Slot | Recomendação | Motivo |
+|---|---|---|
+| Tank | Paladino Proteção ou Guerreiro Proteção | Muitos casts para interromper, precisam de mobilidade |
+| Healer | Sacerdote Disciplina ou Druida Restauração | Dano de raid constante, precisam de HoTs |
+| DPS 1 | Monge Vento do Vento ou Ladino | Interrupt confiável + mobilidade |
+| DPS 2 | Qualquer spec com forte single-target | Para os Espíritos Vinculados |
+| DPS 3 | Spec com burst AoE | Para limpar trash e Espíritos Registradores |
+
+## Dicas de timer
+
+- **Melhor skip**: Corridor dos Espectros (economiza ~90s com Shroud)
+- **Pull maior seguro**: Primeira sala (4 Guardas Esqueletais juntos se o tank tiver CD disponível)
+- **Gargalo de tempo**: Boss 2 (Espíritos Vinculados) — groups sem coordenação de DPS podem travar aqui
+- **Tempo ideal para keys altas**: Boss 1 em 6 min, Boss 2 em 15 min, Boss 3 em 28 min

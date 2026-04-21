@@ -1,0 +1,158 @@
+---
+title: O Véu Escarlate
+description: Guia da dungeon O Véu Escarlate — um véu entre a realidade e o Plano da Void que se abre sobre Quel'Thalas.
+icon: achievement_challengemode_gold
+category: pve
+difficulty: intermediario
+order: 15
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+O Véu Escarlate é uma dimensão limítrofe — um espaço entre o mundo real e o Plano da Void que se formou quando a barreira entre os dois planos começou a se romper sobre Quel'Thalas. Nessa dimensão, as leis da realidade são instáveis: o chão pode deixar de existir, sombras têm massa e os próprios jogadores podem se defrontar com versões corrompidas de si mesmos. O grupo adentra o Véu para fechar o nó dimensional que está rasgando o tecido da realidade.
+
+## Visão geral
+
+| | |
+|---|---|
+| **Localização** | Plano limítrofe sobre Quel'Thalas |
+| **Bosses** | 3 |
+| **Tempo limite (M+)** | 32 minutos |
+| **Trash mínimo** | 100% |
+| **Dificuldades** | Normal, Heroico, Mítico, Mítico+ |
+
+<Callout type="lore" title="A natureza do Véu">
+O Véu Escarlate recebe esse nome porque ao amanhecer, a névoa dimensional toma uma cor carmesim avermelhada visível do chão de Quel'Thalas. Os Elfos do Sangue chamam esse fenômeno de "A Sangria do Céu" — um presságio assustador que precede a chegada de entidades mais poderosas da Void.
+</Callout>
+
+## Trash importante
+
+**Tecelões Menores** — Aranhas da Void que tecem redes no chão. As redes causam slow de 80% — quebre-as ou evite pisar. Aranhas são prioridade pois podem imobilizar o tank.
+
+**Ecos da Realidade** — Versões fantasmagóricas de aventureiros que morreram no Véu. Usam habilidades aleatórias de classes jogáveis. Imprevisíveis mas gerenciáveis com interrupts.
+
+**Vigias do Véu** — Entidades longilíneas que aplicam *Distorção de Realidade* (espelha os controles de movimento do jogador por 4 segundos). Cause efeito em apenas um jogador por vez.
+
+<Callout type="warning" title="Queda no vazio">
+Em várias seções da dungeon, o piso é parcialmente inexistente — plataformas flutuantes sobre um abismo de Void. Cair mata instantaneamente. Cuidado com knockbacks.
+</Callout>
+
+## Boss 1 — Tecelã do Véu
+
+*Ela tece não apenas teias. Ela tece a própria realidade — e a está desfazendo.*
+
+A Tecelã do Véu é uma aranha colossal que existe parcialmente em ambos os planos — seu corpo físico está no Véu, mas suas pernas se estendem para além da realidade visível. Ela usa teias para controlar o campo de batalha, forçando o grupo a se posicionar cuidadosamente.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Teia Aprisionante** | Envolve um jogador aleatório em teia, imobilizando-o por 6 segundos. Quebre a teia atacando-a (30k de vida). |
+| **Teia de Área** | Lança uma rede de teia que cobre 1/4 da arena. Fique na metade oposta ou pule sobre a rede antes que solidifique. |
+| **Presas do Vazio** | Ataque no tank causando dano de Void. Aplica *Veneno das Trevas* (DoT que reduz cura recebida em 20%). Dispele com prioridade. |
+| **Invocar Filhotes** | Convoca 6 aranhas menores que perseguem jogadores aleatórios. Morrem rapidamente mas causam slow cumulativo. |
+| **Teia do Destino** | A Tecelã conecta 2 jogadores com uma teia — eles devem se afastar um do outro rapidamente (4 metros) para romper a teia antes que ela exploda causando dano fatal. |
+
+### Estratégia por função
+
+**Tanks:** Posicione a Tecelã longe das bordas — *Teia de Área* cobre 1/4 da arena e pode forçar o grupo para perto dos abismos. Use CDs quando *Veneno das Trevas* estiver ativo (reduz a eficiência da cura).
+
+**DPS:** Quando um colega de grupo estiver preso em *Teia Aprisionante*, quebre-a imediatamente — um jogador imobilizado é vulnerável a todos os outros ataques. *Filhotes* devem ser mortos com AoE para evitar acúmulo de slow.
+
+**Healers:** *Veneno das Trevas* deve ser removido do tank com prioridade. Monitore quem está conectado com *Teia do Destino* — esses dois jogadores sofrerão dano alto quando a teia romper (seja por separação ou por expiração).
+
+<Callout type="tip" title="Teia do Destino">
+Quando a Teia do Destino conectar dois jogadores, comunique pelo voz imediatamente quem está conectado com quem. Eles devem correr em direções opostas. Em keys altas, dois jogadores com *Teia do Destino* que ficam confusos podem causar uma limpeza do grupo.
+</Callout>
+
+## Boss 2 — Duplo Sombrio
+
+*"Você pensa que conhece a si mesmo? Aqui, no Véu, sua sombra sabe mais."*
+
+O Duplo Sombrio é talvez a luta mais psicologicamente perturbadora de Midnight. Cada jogador do grupo enfrenta uma cópia corrompida de si mesmo — uma sombra que usa as mesmas habilidades do jogador, mas a serviço da Void. Toda a luta exige que cada um gerencie seu próprio duplo.
+
+### Mecânica central — Duplos individuais
+
+Ao entrar na sala, cada jogador recebe seu próprio *Duplo Sombrio* — um NPC com as habilidades da sua classe. Os duplos são atribuídos individualmente e preferem atacar seu "original" correspondente.
+
+| Regra | Detalhe |
+|---|---|
+| Cada duplo tem 100% da vida do jogador original | São frágeis para o grupo mas resistentes para o "original" |
+| Duplos usam habilidades da classe | Um duplo de Mago conjura Bola de Fogo, um de Guerreiro usa Investida, etc. |
+| Não fique parado | Os duplos espelham habilidades usadas no último segundo — use habilidades diferentes das que você usou anteriormente |
+| Duplos compartilham dano de AoE | Concentrar AoE pode matar todos rapidamente — mas cuidado com os ataques deles |
+
+### Habilidades gerais dos Duplos
+
+| Habilidade | Descrição |
+|---|---|
+| **Espelho de Sombra** | Usa a última habilidade que o "original" usou, mas em versão de Void (dano duplo). Varie suas habilidades. |
+| **Convergência** | Se 2 ou mais duplos ficarem a menos de 3 metros um do outro, eles se fusionam e ganham 200% de dano. Mantenha os duplos separados. |
+| **Investida Sombria** | O duplo corre em direção ao "original" em linha reta causando dano massivo. Desvie movendo-se lateralmente. |
+| **Forma do Vazio** | Quando um duplo atinge 20% de vida, transforma e ganha 50% de velocidade por 8 segundos. |
+
+### Estratégia por função
+
+Esta é uma luta onde não há um "tank" definido — todos gerenciam seu próprio duplo. Recomendações:
+
+- O **tank** deve manter seu próprio duplo com kite ativo — não parar em lugar algum.
+- **Healers** devem curar o grupo mantendo seu próprio duplo longe de outros duplos.
+- **DPS** devem concentrar o dano no duplo correspondente usando habilidades variadas.
+
+<Callout type="warning" title="Convergência é fatal">
+Se dois duplos se fundirem (Convergência), o duplo fusionado causará dano suficiente para matar qualquer jogador em 2 ataques. Mantenha atenção na posição dos outros duplos além do seu próprio.
+</Callout>
+
+## Boss 3 — Sra. do Véu
+
+*"Este véu é meu. E vocês... são apenas mais fios na minha tapeçaria."*
+
+A Senhora do Véu é a entidade que controla a dimensão limítrofe — uma entidade Void que assumiu a soberania do espaço entre os planos e usa essa posição para rasgar buracos na realidade de Quel'Thalas. É a mais poderosa das entidades encontradas na dungeon.
+
+### Fase 1 — Manifesta (100%–60%)
+
+| Habilidade | Descrição |
+|---|---|
+| **Golpe do Véu** | Ataque poderoso no tank. Tank swap a cada 2 stacks de *Marca do Véu*. |
+| **Portal Dimensional** | Abre um portal no chão — após 3 segundos, succiona todos os jogadores dentro de 5 metros para dentro (morte instantânea). Afaste-se dos portais. |
+| **Névoa Sombria** | Envolve um jogador em névoa — ele fica invisível para aliados e inimigos por 6 segundos mas continua sofrendo dano de Void. |
+| **Raio de Realidade** | Linha de dano de Void que atravessa a arena. Desvie movendo-se perpendicularmente. |
+
+### Fase de Invulnerabilidade (60%–40%)
+
+Em 60%, a Senhora torna-se invulnerável e abre 4 portais nos cantos da arena. Cada portal contém um fragmento de sua essência que deve ser destruído. O grupo tem 30 segundos — após esse tempo, a Senhora se reconstituiu e reinicia a luta do início.
+
+### Fase 2 — Manifestação Plena (40%–0%)
+
+| Habilidade | Descrição |
+|---|---|
+| **Colapso do Véu** | A cada 30 segundos, metade da arena colapsa temporariamente (plataformas desaparecem). O grupo deve ficar na metade oposta. |
+| **Todas as habilidades da Fase 1** | Continuam ativas com maior frequência. |
+| **Vórtice Final** | Aos 10% de vida, a Senhora lança um vórtice de Void que cresce continuamente. Dano crescente — elimine ela rapidamente. |
+
+### Estratégia por função
+
+**Tanks:** Gerencie as trocas de tank cuidadosamente. Durante a fase de invulnerabilidade, ajude a matar os fragmentos nos portais — o timer de 30 segundos é apertado.
+
+**DPS:** Na fase de invulnerabilidade, divida o grupo entre os 4 portais (1-2 jogadores por portal). Burste cada fragmento rápido. Na Fase 2, use todos os CDs ofensivos disponíveis para matar a Senhora antes que o *Vórtice Final* fique incontrolável.
+
+**Healers:** *Névoa Sombria* é perigosa porque o jogador continua sofrendo dano mas você não consegue vê-lo visualmente. Use heals de AoE preventivos durante a névoa. Na fase de invulnerabilidade, você precisará de mobilidade total — posicione-se perto do centro para alcançar todos os portais.
+
+<Callout type="tip" title="Loot notável">
+A Senhora do Véu tem chance de dropar o **Manto do Véu Dimensional** (capa com efeito de portal permanente) e o **Cristal do Plano Limítrofe** (trinket que abre um micro-portal pessoal para esquivar de ataques direcionados).
+</Callout>
+
+## Composição ideal
+
+| Slot | Recomendação | Motivo |
+|---|---|---|
+| Tank | Druida Guardião | Mobilidade para portais e forte self-healing para o Duplo Sombrio |
+| Healer | Sacerdote Sagrado | Heals de AoE para Névoa Sombria e fase de invulnerabilidade |
+| DPS 1-3 | Mobilidade alta | Portais e Colapso do Véu punem jogadores lentos |
+
+## Dicas de timer
+
+- **Melhor skip**: Grupos de Ecos da Realidade com Invisibilidade (economiza ~2 min)
+- **Gargalo de tempo**: Boss 2 (Duplo Sombrio) — grupos sem coordenação podem sofrer muito
+- **Fase de invulnerabilidade**: O maior desperdício de tempo possível se o grupo não tiver um plano para os 4 portais
+- **Tempo ideal para keys altas**: Boss 1 em 7 min, Boss 2 em 17 min, Boss 3 em 28 min

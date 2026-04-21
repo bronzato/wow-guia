@@ -1,0 +1,151 @@
+---
+title: Câmaras da Maré Sombria
+description: Guia da dungeon Câmaras da Maré Sombria — câmaras submersas onde a Void corrompeu as correntes do oceano próximo a Quel'Thalas.
+icon: achievement_challengemode_gold
+category: pve
+difficulty: intermediario
+order: 17
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+As costas de Quel'Thalas sempre foram protegidas por correntes mágicas que os Elfos do Sangue chamavam de "Maré Prateada" — fluxos de água encantada que repeliam invasores e abasteciam a magia arcana da região. Com a chegada da Void, essas correntes foram infectadas e se tornaram a "Maré Sombria" — água corrompida de cor roxa que carrega energia Void e criou criaturas aquáticas monstruosas. O grupo mergulha nas câmaras submersas para destruir os três guardiões da Maré Sombria.
+
+## Visão geral
+
+| | |
+|---|---|
+| **Localização** | Costa norte de Quel'Thalas, câmaras submersas |
+| **Bosses** | 3 |
+| **Tempo limite (M+)** | 31 minutos |
+| **Trash mínimo** | 100% |
+| **Dificuldades** | Normal, Heroico, Mítico, Mítico+ |
+
+<Callout type="lore" title="A Maré Sombria">
+Pescadores élfos nas costas de Quel'Thalas foram os primeiros a perceber a mudança — os peixes morreram, o mar ficou quieto, e depois a água começou a escurecer. Os que ousaram entrar no oceano não voltaram. Agora, as câmaras submersas são território da Void.
+</Callout>
+
+## Trash importante
+
+**Crustáceos da Void** — Caranguejos gigantes com carapaça de energia Void. Usam *Garra da Maré* (knockback que pode jogar jogadores em outros packs). Tanks devem posicioná-los longe das beiradas.
+
+**Escoltas das Profundezas** — Humanoides aquáticos corrompidos (Nagas ou Murlocs de Void). Usam *Chamado das Profundezas* (heal que cura inimigos próximos). Interrompa ou mate primeiro.
+
+**Tentáculos da Maré** — Tentáculos de Void emergindo do chão. Imóveis mas com alto dano de área. Mate-os ou contorne-os para economizar tempo.
+
+<Callout type="warning" title="Ambiente subaquático">
+Partes da dungeon têm seções submersas com visibilidade reduzida e movimento levemente comprometido (dependendo da spec). Não há mecânica de respiração — apenas ambiente visual diferente.
+</Callout>
+
+## Boss 1 — Leviathã das Profundezas
+
+*Das profundezas ele veio. Das profundezas, agora, a Void o controla.*
+
+O Leviathã é uma criatura aquática colossal — algo entre uma baleia e um kraken — que vivia nas profundezas do oceano de Quel'Thalas há milênios. A Void o encontrou em seu sono profundo e o infectou. Agora ele emerge para destruir tudo que toca a superfície.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Ondas de Impacto** | Bate a cauda/barbatana no chão, criando 3 ondas que se expandem para fora. Pule sobre as ondas ou posicione-se entre elas. |
+| **Mergulho** | O Leviathã mergulha por 4 segundos, tornando-se inacessível. Ao emergir, cai em cima de um jogador aleatório causando dano em área massivo. Saia da marca no chão. |
+| **Jato de Maré Sombria** | Cone de água corrompida direcionado ao tank. Causa dano de Void e reduz a velocidade de movimento em 50% por 6 segundos. |
+| **Vórtice** | Cria um vórtice de água que puxa todos os jogadores para o centro. Resist usando movement abilities ou correndo contra o fluxo. |
+| **Knockback de Cauda** | Ataque no tank que o lança 8 metros para trás. O tank deve posicionar o boss longe das bordas. |
+
+### Estratégia por função
+
+**Tanks:** Posicione o Leviathã no centro da arena com as costas voltadas para uma parede (para o tank não ser lançado para fora do campo). Use CDs para o *Jato de Maré Sombria*.
+
+**DPS:** Quando o boss *Mergulhar*, preste atenção na marca no chão e saia. Em chaves altas, o impacto do *Mergulho* pode ser fatal se mais de 3 jogadores forem atingidos ao mesmo tempo.
+
+**Healers:** *Vórtice* pode agrupar jogadores que não resistem — se acontecer, use heal de AoE preventivo imediatamente antes que os jogadores se aglomerem. O Knockback de Cauda pode surpreender o tank desprotegido.
+
+<Callout type="tip" title="As ondas">
+O timing das Ondas de Impacto tem um ritmo consistente. Após algumas repetições, você consegue prever quando pular. Há sempre uma faixa segura entre a segunda e a terceira onda — posicione-se lá.
+</Callout>
+
+## Boss 2 — Coral de Void
+
+*Não é animal. Não é planta. É Void em sua forma mais insidiosa: crescimento infinito.*
+
+O Coral de Void é uma estrutura biológica viva — uma colônia de coral aquático que foi completamente infestada pela Void. Ao contrário de outros bosses, não é um ser único mas uma entidade distribuída: destruir partes dela faz crescer outras. A mecânica central é gerenciar adds sem permitir regeneração.
+
+### Mecânica central — Regeneração em cadeia
+
+O Coral de Void nunca pode ser morto diretamente — ele regenera. Para derrotá-lo, o grupo deve destruir 4 *Núcleos de Coral* simultaneamente em uma janela de 10 segundos. Cada núcleo regenera se não for destruído dentro dessa janela.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Tentáculo do Coral** | Evoca um tentáculo de coral que envolve um jogador aleatório, imobilizando-o. Quebre atacando o tentáculo (20k de vida). |
+| **Esporos de Void** | A cada 20 segundos, dispersa esporos que criam Fragmentos de Coral menores (adds com 10k de vida). Se não mortos em 15 segundos, viram novos Núcleos de Coral. |
+| **Pulso Vital** | O Coral pulsa energia Void em todos os jogadores a cada 6 segundos. Dano aumenta com cada Núcleo vivo. |
+| **Regeneração** | Se qualquer Núcleo de Coral não for destruído junto com os outros (janela de 10s), todos os Núcleos voltam a 100% de vida. |
+| **Barreira de Espinhos** | Um escudo de espinhos cobre todos os Núcleos — atacá-los causa dano reflexivo ao atacante. O escudo deve ser removido destruindo os Esporos primeiro. |
+
+### Estratégia por função
+
+Esta luta é sobre coordenação pura. O grupo precisa:
+1. Destruir todos os *Esporos de Void* antes que virem Núcleos extras.
+2. Acumular dano nos 4 Núcleos de Coral de forma igual.
+3. Matar todos os 4 Núcleos dentro da janela de 10 segundos.
+
+**Tanks:** Mantenha o aggro nos Fragmentos de Coral (adds dos esporos). Libere os jogadores presos pelos Tentáculos do Coral quando não houver outra prioridade.
+
+**DPS:** Designe um DPS para cada Núcleo de Coral. Os outros 2 limpam Esporos. Quando o RL (raidleader) der o sinal, todos matam o Núcleo designado ao mesmo tempo.
+
+**Healers:** *Pulso Vital* com múltiplos Núcleos vivos causa dano de raid pesado. Mantenha HoTs ativos e use um CD de grupo se os Núcleos não estiverem morrendo rápido.
+
+<Callout type="warning" title="Timing crítico">
+A tentação de matar um Núcleo de Coral que está baixo de HP enquanto os outros ainda estão em 80% é enorme — e é um erro fatal. Um Núcleo a 0% puxará todos os outros de volta a 100%. Aguarde o sinal para matar todos juntos.
+</Callout>
+
+## Boss 3 — Almirante das Trevas
+
+*Navegou os mares de Quel'Thalas por décadas. Então, a Maré Sombria o encontrou. E ele descobriu que o oceano é mais vasto do que pensava.*
+
+O Almirante das Trevas era um renomado comandante naval dos Elfos do Sangue. Quando a Maré Sombria chegou, ele não fugiu — ficou para lutar. Perdeu. Agora é um servo da Void, comandando criaturas aquáticas corrompidas contra tudo que um dia jurou proteger.
+
+### Habilidades
+
+| Habilidade | Descrição |
+|---|---|
+| **Canhão Naval** | Dispara um projétil de canhão em linha reta causando dano massivo a qualquer jogador na trajetória. Saia da linha vermelha no chão. |
+| **Abordagem** | Invoca 4 marinheiros corrompidos que surgem pelas bordas da arena. Devem ser mortos em 20 segundos ou o Almirante ganha *Tripulação Completa* (+30% dano permanente). |
+| **Bombardeio** | Marca 3 posições aleatórias na arena com círculos vermelhos. Após 3 segundos, projéteis de canhão caem nessas posições. Saia. |
+| **Maré de Sombras** | Inunda uma faixa da arena com Maré Sombria — quem passar pela faixa recebe um DoT de Void por 8 segundos (dispelável). |
+| **Chamado das Profundezas** | O Almirante mergulha brevemente e retorna com 2 Crustáceos da Void. Eles têm alta armadura — use habilidades que ignoram armadura. |
+| **Salva Final** | Ao atingir 15% de vida, ativa todos os canhões da arena simultaneamente, bombardeando posições aleatórias por 10 segundos. Use CDs de sobrevivência. |
+
+### Estratégia por função
+
+**Tanks:** O *Canhão Naval* tem direção visual clara — posicione o Almirante de forma que o canhão aponte para longe do grupo. Gerencie o aggro dos *Crustáceos da Void* quando aparecerem.
+
+**DPS:** *Abordagem* é prioridade — os 4 marinheiros devem morrer antes dos 20 segundos. Use AoE burst. Quando a Salva Final começar em 15%, use CDs pessoais defensivos e continue causando dano.
+
+**Healers:** *Maré de Sombras* vai pegar jogadores distraídos — tenha dispels prontos. A *Salva Final* em 15% é uma corrida contra o relógio: heale o grupo enquanto os DPS terminam o Almirante.
+
+<Callout type="lore" title="O fim do Almirante">
+Ao morrer, o Almirante recupera brevemente a lucidez — murmurando o nome dos mares que navegou e pedindo que as correntes o levem de volta para onde um dia foi livre. Uma das mortes mais melancólicas da Season 1.
+</Callout>
+
+<Callout type="tip" title="Loot notável">
+O Almirante das Trevas dropa o **Capacete do Almirante Corrompido** (transmog de chapéu naval de Void) e o **Canhão Portátil da Maré Sombria** (trinket com proc de canhão que causa dano em linha).
+</Callout>
+
+## Composição ideal
+
+| Slot | Recomendação | Motivo |
+|---|---|---|
+| Tank | Guerreiro Proteção | Shockwave para os marinheiros da Abordagem + forte mitigation |
+| Healer | Druida Restauração | HoTs passivos para o Pulso Vital do Coral + mobilidade |
+| DPS 1 | AoE burst forte | Para os adds de Abordagem e Esporos do Coral |
+| DPS 2-3 | Qualquer especialização equilibrada | Mix de single-target e AoE é ideal |
+
+## Dicas de timer
+
+- **Melhor skip**: Tentáculos da Maré (estáticos, podem ser contornados — economiza 90s)
+- **Gargalo de tempo**: Boss 2 (Coral de Void) — luta de alta coordenação que pode desperdiçar muito tempo com regenerações
+- **Tempo ideal para keys altas**: Boss 1 em 7 min, Boss 2 em 18 min, Boss 3 em 27 min

@@ -1,0 +1,91 @@
+---
+title: Guardião Corrompido
+description: Boss 2 de O Coração das Trevas — um antigo guardião de Quel'Thalas corrompido pela Void.
+icon: achievement_boss_archaedas
+category: pve
+difficulty: intermediario
+order: 23
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+O Guardião Corrompido é um dos maiores tesouros perdidos de Quel'Thalas — um golem colossal de pedra arcana construído pelos maiores artesãos élficos para proteger o coração da cidade. Por séculos, ele patrulhou as câmaras profundas sob Silvermoon sem nunca falhar em seu propósito. Quando a corrupção da Void chegou às fundações, o Guardião foi infectado lentamente — seus cristais arcanos se tornaram pedras de sombra, sua energia protetora se transformou em fúria destrutiva.
+
+## Lore
+
+O Guardião foi criado há mais de dois mil anos como a "última defesa" de Quel'Thalas — um mecanismo de proteção que só seria ativado em caso de invasão existencial. Ironicamente, ele foi ativado — mas pela força que deveria destruir, não pela que deveria proteger.
+
+*"INTRUSOS... DETECTADOS. PROTOCOLO DE PROTEÇÃO... CORROMPIDO. PROTOCOLO... DE DESTRUIÇÃO... ATIVADO."*
+
+<Callout type="lore" title="A voz do Guardião">
+Diferente do Arauto (que fala em língua da Void), o Guardião ainda usa fragmentos de sua programação original. Durante a luta, ele grita comandos fragmentados de proteção intercalados com ordens de destruição — representando a batalha interna entre o que ele foi e o que a Void o fez.
+</Callout>
+
+## Overview da luta
+
+O Guardião Corrompido é uma luta de **dois tanques** com mecânicas de escudo, adds e uma fase de frenesi. O desafio central é gerenciar os escudos que aparecem para proteger o boss — o grupo deve quebrar esses escudos rapidamente enquanto lida com adds que tentam curar o boss.
+
+## Habilidades
+
+| Habilidade | Tipo | Descrição |
+|---|---|---|
+| **Golpe Devastador** | Tank | Ataque poderoso que aplica *Armadura Corroída* (reduz armadura em 15%, empilhável até 5x). Tank swap a cada 3 stacks. |
+| **Escudo de Void** | Mecânica central | A cada 40 segundos, o Guardião cria um escudo que absorve 100% do dano. O escudo tem 3 milhões de HP e deve ser destruído em 20 segundos — caso contrário, o Guardião se cura em 15% de vida. |
+| **Invocar Sentinelas** | Adds | Conjura 3 Sentinelas de Pedra a cada 50 segundos. Se chegarem ao Guardião, cada uma o cura em 5% de vida. |
+| **Pulso Arcano Corrompido** | AoE | Pulsa dano de arcano+Void em todos os jogadores a cada 10 segundos. Dano aumenta em cada *Escudo de Void* que não for destruído a tempo. |
+| **Frenesi de Pedra** | Fase | Em 40% de vida, o Guardião entra em frenesi — velocidade de ataque dobra e os *Escudos de Void* aparecem a cada 25 segundos (em vez de 40). |
+| **Colapso Estrutural** | Ambiental | Em 15% de vida, pedaços do teto começam a cair em posições aleatórias da arena. Saia das marcas no chão. |
+| **Fragmentação Final** | Enrage | Se o Guardião não for morto em 8 minutos, ele explode causando dano fatal a todos. |
+
+## Estratégia por função
+
+### Tank
+
+Esta luta usa dois tanks em rotação:
+
+- **Tank 1**: Inicia a luta e acumula stacks de *Armadura Corroída*. Na 3ª stack, anuncia a troca.
+- **Tank 2**: Pega o boss na troca e mantém o aggro enquanto o Tank 1 limpa as stacks.
+- Ambos os tanks devem ajudar a gerenciar as **Sentinelas** quando aparecerem — use habilidades de AoE para manter o aggro delas longe do boss.
+- Durante o *Escudo de Void*, um dos tanks deve liderar o grupo a focar no escudo.
+
+### Healer
+
+- O dano de raid durante *Escudo de Void* é dobrado (o boss continua usando *Pulso Arcano Corrompido* mesmo com o escudo ativo).
+- Prepare CDs de grupo para o início do *Frenesi de Pedra* (40%) — a transição tem um pico de dano significativo.
+- *Colapso Estrutural* (15%) cria caos de posicionamento — mantenha todos acima de 50% de vida durante essa fase.
+
+### DPS
+
+O gerenciamento do *Escudo de Void* é a mecânica mais crítica para os DPS:
+
+1. Quando o escudo aparecer, **todos os DPS focam o escudo imediatamente**.
+2. O escudo tem 3 milhões de HP — em 20 segundos, é ~150k DPS por jogador.
+3. Se o escudo não for destruído, a cura de 15% pode resetar todo o seu progresso.
+4. As **Sentinelas** são prioridade secundária — devem ser mortas antes de chegarem ao boss, mas não tão importantes quanto o escudo.
+
+<Callout type="warning" title="Erro clássico: DPS no escudo">
+Grupos que não conseguem destruir o *Escudo de Void* em tempo ficam presos em um ciclo negativo: o boss se cura, o dano de *Pulso Arcano* aumenta, healers ficam sobrecarregados. Se o grupo falhou no primeiro escudo, reorganize as prioridades imediatamente.
+</Callout>
+
+## Fase de frenesi (40%)
+
+Em 40% de vida, o *Frenesi de Pedra* muda fundamentalmente a luta:
+
+- Velocidade de ataque do tank dobra — tank swap precisa acontecer mais cedo (2 stacks)
+- *Escudos de Void* a cada 25 segundos em vez de 40 — o grupo fica praticamente sempre em modo de burst
+- *Sentinelas* continuam aparecendo na mesma frequência
+- Use **Heroism/Bloodlust** em 40% para garantir que cada *Escudo de Void* seja destruído rapidamente
+
+<Callout type="tip" title="Timing do Heroism">
+Alguns grupos preferem usar Heroism/Bloodlust no pull para garantir que os primeiros escudos sejam destruídos com conforto. Outros preferem guardar para o Frenesi em 40%. Ambas as estratégias funcionam — discuta com o grupo antes.
+</Callout>
+
+## Loot notável
+
+| Item | Tipo | Classe |
+|---|---|---|
+| **Escudo do Guardião Corrompido** | Escudo off-hand | Guerreiro, Paladino, Xamã |
+| **Braçadeiras de Pedra Sombria** | Luvas (tank) | Guerreiro, Paladino, Monge, Cavaleiro da Morte |
+| **Cristal de Void Arcano** | Trinket (tank) | Tanks |
+| **Maça do Protetor Caído** | Maça de uma mão | Paladino, Sacerdote, Xamã |
+| **Grevas da Sentinela** | Pernas | Guerreiro, Paladino |

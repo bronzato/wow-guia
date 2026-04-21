@@ -1,0 +1,121 @@
+---
+title: Conselho das Trevas
+description: Boss 3 de O Coração das Trevas — quatro líderes corrompidos que devem morrer em sequência controlada.
+icon: achievement_boss_archaedas
+category: pve
+difficulty: intermediario
+order: 24
+updated: 2026-04-21
+---
+import Callout from '@/components/Callout.astro';
+
+O Conselho das Trevas representa os quatro líderes militares e políticos de Quel'Thalas que foram corrompidos pela Void durante os eventos de Midnight. Não foram traídores voluntários como Aethos — foram capturados, torturados e reconstruídos pela Void como agentes. Cada um carrega fragmentos de quem foi antes, mas distorcidos além do reconhecimento.
+
+## Lore
+
+Os quatro membros do Conselho eram figuras respeitadas de Quel'Thalas antes da invasão:
+
+- **Vorthax, o Guerreiro** — Campeão dos Farstriders, o maior espadachim de sua geração
+- **Sylara, a Maga** — Arquimaga da Academia de Silvermoon, especialista em magia arcana de combate
+- **Mordrel, o Sacerdote** — Sacerdote da Luz que perdeu a fé durante os eventos de Warcraft III e a encontrou novamente... na Void
+- **Kessa, a Ladina** — Espiã chefe dos Elfos do Sangue, mestra em assassinato e venenos
+
+*"Nós fomos Quel'Thalas. Agora somos sua sombra."* — Vorthax, ao iniciar a luta
+
+## Overview da luta
+
+O Conselho das Trevas é uma das lutas mais complexas da raid — quatro alvos simultâneos com habilidades únicas, interações entre membros, e uma mecânica de prioridade de morte que determina o sucesso ou fracasso do grupo.
+
+Ao contrário de muitos fights de conselho, o Conselho das Trevas **não requer** que todos morram ao mesmo tempo. Em vez disso, há uma **ordem específica de morte** que deve ser seguida para evitar que os membros restantes ganhem poderes devastadores.
+
+## Ordem de morte recomendada
+
+**Kessa → Mordrel → Sylara → Vorthax**
+
+| Passo | Motivo |
+|---|---|
+| 1. Kessa primeiro | É a mais perigosa para jogadores não-tanks (aplica venenos de longa duração) |
+| 2. Mordrel segundo | Buffa os demais quando Kessa morre — mata antes que o buff seja aplicado ou logo depois |
+| 3. Sylara terceiro | Com Kessa e Mordrel mortos, ela fica isolada e gerenciável |
+| 4. Vorthax por último | É o mais resistente — precisa de todos os DPS focados no final |
+
+<Callout type="warning" title="Não mate Vorthax primeiro">
+Vorthax tem uma habilidade chamada *Último Tributo* — se ele for o último a morrer, causa um dano ambiental fatal a todos os jogadores. Se ele for o **primeiro** a morrer, ele ressuscita com 50% de vida e ganha 200% de dano. Ele **deve ser morto por último**.
+</Callout>
+
+## Habilidades por membro
+
+### Vorthax, o Guerreiro
+
+| Habilidade | Descrição |
+|---|---|
+| **Golpe Devastador** | Ataque físico no tank que causa dano e knockback. |
+| **Redemoinho** | Gira causando dano em todos os jogadores em 6 metros. Afaste-se. |
+| **Investida das Trevas** | Corre em direção a um jogador aleatório causando dano massivo em linha. |
+| **Último Tributo** | Se morrer por último, explode causando dano letal a todos. Deve ser o último a morrer mas não o último de ser deixado sozinho vivo. |
+
+### Sylara, a Maga
+
+| Habilidade | Descrição |
+|---|---|
+| **Bola de Fogo Sombria** | Projétil direcionado a um jogador aleatório causando dano massivo. |
+| **Barreira Arcana** | Cria um escudo em si mesma ou em outro membro do conselho (absorve 2 mi de dano). Dispele com *Purge* ou quebre com dano. |
+| **Tempestade de Void** | Lança projéteis de Void em área que criam poças no chão por 20 segundos. |
+| **Potencializar Aliado** | Buffa um membro vivo do conselho em +30% de dano por 15 segundos. Interrompa imediatamente. |
+
+### Mordrel, o Sacerdote
+
+| Habilidade | Descrição |
+|---|---|
+| **Abraço da Void** | Heal em área que cura todos os membros do conselho em 3% de vida por 5 segundos. Interrompa. |
+| **Maldição do Esquecimento** | Debuff em 3 jogadores que apaga habilidades do action bar por 8 segundos. Dispele ou aguarde expirar. |
+| **Raio de Void** | Laser que atravessa a sala em linha reta. Saia da linha. |
+| **Ressurreição Sombria** | Ao morrer, Mordrel tenta ressuscitar o membro morto mais recentemente com 20% de vida. Interrompa com prioridade máxima. |
+
+### Kessa, a Ladina
+
+| Habilidade | Descrição |
+|---|---|
+| **Veneno das Trevas** | Aplica DoT de veneno+Void em 3 jogadores aleatórios por 30 segundos. Causa dano pesado — dispele se possível. |
+| **Emboscada** | Desaparece e reaparece atrás de um jogador aleatório (não-tank) causando dano massivo. |
+| **Evisceração** | Ataque no tank com risco de sangramento — tank swap a cada 2 stacks. |
+| **Névoa de Veneno** | Em 30% de vida, Kessa libera uma névoa de veneno que cobre 1/3 da arena por 15 segundos. Reposicione o grupo. |
+
+## Estratégia por função
+
+### Tanks
+
+Esta luta requer **dois ou três tanks** dependendo da composição:
+
+- **Tank 1**: Foca Vorthax — o mais perigoso para tanks.
+- **Tank 2**: Kessa e Mordrel (podem ficar próximos um do outro para facilitar o gerenciamento).
+- Quando Kessa e Mordrel morrerem, o Tank 2 auxilia com Sylara.
+- Comunique os tank swaps de Kessa (Evisceração stacks) via voice.
+
+### Healer
+
+- *Abraço da Void* de Mordrel é a prioridade máxima de interrupt para healers — é uma cura massiva nos bosses.
+- *Veneno das Trevas* de Kessa é um DoT pesado — dispele nos três jogadores afetados em sequência rápida.
+- *Ressurreição Sombria* de Mordrel ao morrer é o segundo maior risco — monitorar e interromper.
+- Prepare um CD de grupo para quando Kessa libertar *Névoa de Veneno* em 30%.
+
+### DPS
+
+- Siga a ordem de morte: Kessa → Mordrel → Sylara → Vorthax.
+- Interrupt de *Potencializar Aliado* de Sylara é prioridade quando ela tentar buffar Vorthax (especialmente no final quando ele é o único restante).
+- Ao matar Kessa, esteja pronto para interromper imediatamente a *Ressurreição Sombria* de Mordrel.
+- Use CDs ofensivos no início de cada alvo para garantir que morram na ordem certa.
+
+<Callout type="tip" title="Controle de adds">
+Após Kessa ou Mordrel morrerem, ocasionalmente aparecem Sombras dos Caídos — versões fracas dos membros mortos que devem ser eliminadas rapidamente. Um DPS pode se designar para limpar essas sombras enquanto os demais continuam o boss principal.
+</Callout>
+
+## Loot notável
+
+| Item | Tipo | Classe |
+|---|---|---|
+| **Lâmina do Conselho Partido** | Espada de uma mão | Guerreiro, Paladino, Cavaleiro da Morte |
+| **Capuz da Arquimaga Corrompida** | Capacete (caster) | Mago, Feiticeiro, Bruxo |
+| **Adagas Gêmeas de Kessa** | Adaga (DPS agilidade) | Ladino, Monge, Caçador, Xamã |
+| **Bastão das Trevas Sagradas** | Bastão (healer) | Sacerdote, Druida, Xamã |
+| **Anel do Conselho das Sombras** | Anel | Todas as classes |
