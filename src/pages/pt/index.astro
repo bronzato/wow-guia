@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import GuideCard from '@/components/GuideCard.astro';
 import FadeIn from '@/components/motion/FadeIn.tsx';
-import LiveStatus from '@/components/LiveStatus.tsx';
 import { getCollection } from 'astro:content';
 import { t, guidesBase, searchPath, type Lang } from '@/i18n/ui';
 
@@ -35,21 +34,6 @@ const featured = all.sort((a, b) => a.data.order - b.data.order).slice(0, 6);
     </FadeIn>
   </section>
 
-  <!-- Status ao Vivo -->
-  <section class="mt-10">
-    <FadeIn client:visible>
-      <h2 class="font-display text-2xl text-starlight mb-4 flex items-center gap-3">
-        <span class="relative flex h-2.5 w-2.5">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-arcane-500 opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-arcane-500"></span>
-        </span>
-        Status ao Vivo
-      </h2>
-    </FadeIn>
-    <LiveStatus client:load />
-  </section>
-
-  <!-- Guias em Destaque -->
   <section class="mt-16">
     <FadeIn client:visible>
       <h2 class="font-display text-3xl text-starlight mb-6 flex items-baseline gap-3">
